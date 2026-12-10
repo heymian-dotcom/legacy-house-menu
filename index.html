@@ -550,6 +550,7 @@ input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
 .menu-row.is-selected { background: #faf0e7; box-shadow: inset .17rem 0 #b97b54; }
 .dish-name { color: var(--foreground); font-size: .94rem; font-weight: 690; }
 .dish-notes { color: var(--muted-foreground); font-size: .76rem; line-height: 1.45; }
+.dish-original { display: block; margin-top: .15rem; color: var(--muted-foreground); font-size: .78rem; line-height: 1.4; overflow-wrap: anywhere; }
 .preorder-note { color: var(--warning); }
 .dish-price label { max-width: 100%; flex-wrap: wrap; }
 .line-total { color: var(--primary); }
@@ -1784,6 +1785,9 @@ input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
     const dishUnit = item => state.lang === 'ja' && item.id === 'm26' ? '半頭' : tr(item.unit);
     const dishNote = item => state.lang === 'ja' ? (JAPANESE_MENU[item.id].note || '') : item.note;
     const dishExplanation = item => state.lang === 'ja' ? (JAPANESE_MENU[item.id].explanation || '') : '';
+    const dishOriginalHTML = item => state.lang === 'ja'
+      ? `<span class="dish-original" lang="zh-Hant">${esc(item.name)}</span>`
+      : '';
     const drinkName = drink => DRINK_PRESETS.some(preset => preset.name === drink.name) ? tr(drink.name) : drink.name;
     const uiLocale = () => state.lang === 'ja' ? 'ja' : 'zh-Hant';
     const budgetBalance = amount => amount < 0 ? tr('超支 {0}', fmt(-amount)) : tr('剩餘 {0}', fmt(amount));
@@ -2119,6 +2123,7 @@ input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="dish-name font-medium text-sm">${esc(dishName(item))}</span>
             </div>
+            ${dishOriginalHTML(item)}
             ${dishExplanation(item) ? `<p class="dish-notes">${esc(dishExplanation(item))}</p>` : ''}
             ${dishNote(item) ? `<p class="dish-notes ${isPreorder ? 'preorder-note' : ''}">${esc(dishNote(item))}</p>` : ''}
             <div class="dish-price flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
@@ -2188,7 +2193,10 @@ input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
         const qty = state.draft.quantities[it.id];
         const price = getItemPrice(it);
         return `<div class="flex items-center justify-between gap-2 py-1 text-xs">
-          <span class="truncate flex-1" title="${esc(dishName(it))}">${esc(dishName(it))} <span class="text-[var(--muted-foreground)]">×${qty}</span></span>
+          <div class="min-w-0 flex-1">
+            <div class="truncate" title="${esc(dishName(it))}">${esc(dishName(it))} <span class="text-[var(--muted-foreground)]">×${qty}</span></div>
+            ${dishOriginalHTML(it)}
+          </div>
           <span class="tabular-nums font-medium shrink-0">${price !== null ? fmtShort(price * qty) : tr("待報價")}</span>
           <button type="button" data-item-set="${it.id}" data-val="0" class="text-[var(--muted-foreground)] hover:text-[var(--error)]">✕</button>
         </div>`;
@@ -2415,6 +2423,7 @@ input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
                       return `<tr>
                         <td class="py-2 px-3">
                           <div class="font-medium text-sm">${esc(dishName(s.item))}</div>
+                          ${dishOriginalHTML(s.item)}
                           <div class="text-[var(--muted-foreground)]">${esc(tr(s.item.cat))} · ${esc(dishUnit(s.item))}</div>
                         </td>
                         <td class="py-2 px-3 text-right tabular-nums font-medium">${s.item.price !== null ? fmt(s.item.price) : tr("時價")}</td>
