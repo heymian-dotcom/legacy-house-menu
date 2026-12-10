@@ -1,0 +1,3110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#461a23">
+  <title>彤福軒 · 聚餐選菜與預算助手</title>
+  <style>
+/*! tailwindcss v4.1.18 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-rotate-x:initial;--tw-rotate-y:initial;--tw-rotate-z:initial;--tw-skew-x:initial;--tw-skew-y:initial;--tw-space-y-reverse:0;--tw-divide-y-reverse:0;--tw-border-style:solid;--tw-font-weight:initial;--tw-ordinal:initial;--tw-slashed-zero:initial;--tw-numeric-figure:initial;--tw-numeric-spacing:initial;--tw-numeric-fraction:initial;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000;--tw-outline-style:solid;--tw-blur:initial;--tw-brightness:initial;--tw-contrast:initial;--tw-grayscale:initial;--tw-hue-rotate:initial;--tw-invert:initial;--tw-opacity:initial;--tw-saturate:initial;--tw-sepia:initial;--tw-drop-shadow:initial;--tw-drop-shadow-color:initial;--tw-drop-shadow-alpha:100%;--tw-drop-shadow-size:initial}}}@layer theme{:root,:host{--font-sans:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";--font-mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--color-black:#000;--spacing:.25rem;--container-xs:20rem;--text-xs:.75rem;--text-xs--line-height:calc(1/.75);--text-sm:.875rem;--text-sm--line-height:calc(1.25/.875);--text-base:1rem;--text-base--line-height:calc(1.5/1);--font-weight-normal:400;--font-weight-medium:500;--font-weight-semibold:600;--font-weight-bold:700;--radius-lg:.5rem;--radius-xl:.75rem;--radius-2xl:1rem;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4,0,.2,1);--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring{outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab,currentcolor 50%,transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.sr-only{clip-path:inset(50%);white-space:nowrap;border-width:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}.fixed{position:fixed}.inset-0{inset:calc(var(--spacing)*0)}.top-4{top:calc(var(--spacing)*4)}.right-4{right:calc(var(--spacing)*4)}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2/span 2}.col-span-3{grid-column:span 3/span 3}.col-span-4{grid-column:span 4/span 4}.col-span-5{grid-column:span 5/span 5}.col-span-12{grid-column:span 12/span 12}.mt-0{margin-top:calc(var(--spacing)*0)}.mt-0\.5{margin-top:calc(var(--spacing)*.5)}.mt-1{margin-top:calc(var(--spacing)*1)}.mr-1{margin-right:calc(var(--spacing)*1)}.mb-1{margin-bottom:calc(var(--spacing)*1)}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.inline-flex{display:inline-flex}.table{display:table}.h-2{height:calc(var(--spacing)*2)}.h-full{height:100%}.max-h-\[38vh\]{max-height:38vh}.w-7{width:calc(var(--spacing)*7)}.w-10{width:calc(var(--spacing)*10)}.w-20{width:calc(var(--spacing)*20)}.w-24{width:calc(var(--spacing)*24)}.w-32{width:calc(var(--spacing)*32)}.w-full{width:100%}.max-w-xs{max-width:var(--container-xs)}.min-w-0{min-width:calc(var(--spacing)*0)}.flex-1{flex:1}.shrink-0{flex-shrink:0}.transform{transform:var(--tw-rotate-x,)var(--tw-rotate-y,)var(--tw-rotate-z,)var(--tw-skew-x,)var(--tw-skew-y,)}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-end{align-items:flex-end}.items-start{align-items:flex-start}.justify-between{justify-content:space-between}.gap-1{gap:calc(var(--spacing)*1)}.gap-1\.5{gap:calc(var(--spacing)*1.5)}.gap-2{gap:calc(var(--spacing)*2)}.gap-2\.5{gap:calc(var(--spacing)*2.5)}.gap-3{gap:calc(var(--spacing)*3)}.gap-4{gap:calc(var(--spacing)*4)}:where(.space-y-1>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*1)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*1)*calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-1\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*1.5)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*1.5)*calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-2>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*2)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*2)*calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-2\.5>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*2.5)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*2.5)*calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-3>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*3)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*3)*calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-4>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing)*4)*var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing)*4)*calc(1 - var(--tw-space-y-reverse)))}.gap-x-2{column-gap:calc(var(--spacing)*2)}.gap-y-1{row-gap:calc(var(--spacing)*1)}:where(.divide-y>:not(:last-child)){--tw-divide-y-reverse:0;border-bottom-style:var(--tw-border-style);border-top-style:var(--tw-border-style);border-top-width:calc(1px*var(--tw-divide-y-reverse));border-bottom-width:calc(1px*calc(1 - var(--tw-divide-y-reverse)))}:where(.divide-\[var\(--border\)\]>:not(:last-child)){border-color:var(--border)}.self-center{align-self:center}.truncate{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:.25rem}.rounded-full{border-radius:3.40282e38px}.rounded-lg{border-radius:var(--radius-lg)}.rounded-xl{border-radius:var(--radius-xl)}.rounded-t-2xl{border-top-left-radius:var(--radius-2xl);border-top-right-radius:var(--radius-2xl)}.rounded-l-lg{border-top-left-radius:var(--radius-lg);border-bottom-left-radius:var(--radius-lg)}.rounded-r-lg{border-top-right-radius:var(--radius-lg);border-bottom-right-radius:var(--radius-lg)}.border{border-style:var(--tw-border-style);border-width:1px}.border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.border-b{border-bottom-style:var(--tw-border-style);border-bottom-width:1px}.border-\[var\(--border\)\]{border-color:var(--border)}.border-\[var\(--primary\)\]\/40{border-color:var(--primary)}@supports (color:color-mix(in lab, red, red)){.border-\[var\(--primary\)\]\/40{border-color:color-mix(in oklab,var(--primary)40%,transparent)}}.bg-\[var\(--background\)\]{background-color:var(--background)}.bg-\[var\(--card\)\]{background-color:var(--card)}.bg-\[var\(--primary\)\],.bg-\[var\(--primary\)\]\/10{background-color:var(--primary)}@supports (color:color-mix(in lab, red, red)){.bg-\[var\(--primary\)\]\/10{background-color:color-mix(in oklab,var(--primary)10%,transparent)}}.bg-\[var\(--primary\)\]\/15{background-color:var(--primary)}@supports (color:color-mix(in lab, red, red)){.bg-\[var\(--primary\)\]\/15{background-color:color-mix(in oklab,var(--primary)15%,transparent)}}.bg-\[var\(--secondary\)\],.bg-\[var\(--secondary\)\]\/60{background-color:var(--secondary)}@supports (color:color-mix(in lab, red, red)){.bg-\[var\(--secondary\)\]\/60{background-color:color-mix(in oklab,var(--secondary)60%,transparent)}}.bg-\[var\(--secondary\)\]\/70{background-color:var(--secondary)}@supports (color:color-mix(in lab, red, red)){.bg-\[var\(--secondary\)\]\/70{background-color:color-mix(in oklab,var(--secondary)70%,transparent)}}.bg-black{background-color:var(--color-black)}.bg-black\/50{background-color:#00000080}@supports (color:color-mix(in lab, red, red)){.bg-black\/50{background-color:color-mix(in oklab,var(--color-black)50%,transparent)}}.bg-transparent{background-color:#0000}.p-2{padding:calc(var(--spacing)*2)}.p-2\.5{padding:calc(var(--spacing)*2.5)}.p-3{padding:calc(var(--spacing)*3)}.p-3\.5{padding:calc(var(--spacing)*3.5)}.p-4{padding:calc(var(--spacing)*4)}.p-6{padding:calc(var(--spacing)*6)}.p-8{padding:calc(var(--spacing)*8)}.px-1{padding-inline:calc(var(--spacing)*1)}.px-1\.5{padding-inline:calc(var(--spacing)*1.5)}.px-2{padding-inline:calc(var(--spacing)*2)}.px-2\.5{padding-inline:calc(var(--spacing)*2.5)}.px-3{padding-inline:calc(var(--spacing)*3)}.px-3\.5{padding-inline:calc(var(--spacing)*3.5)}.px-4{padding-inline:calc(var(--spacing)*4)}.py-0{padding-block:calc(var(--spacing)*0)}.py-0\.5{padding-block:calc(var(--spacing)*.5)}.py-1{padding-block:calc(var(--spacing)*1)}.py-1\.5{padding-block:calc(var(--spacing)*1.5)}.py-2{padding-block:calc(var(--spacing)*2)}.py-2\.5{padding-block:calc(var(--spacing)*2.5)}.py-3{padding-block:calc(var(--spacing)*3)}.pt-1{padding-top:calc(var(--spacing)*1)}.pt-2{padding-top:calc(var(--spacing)*2)}.pt-2\.5{padding-top:calc(var(--spacing)*2.5)}.pr-1{padding-right:calc(var(--spacing)*1)}.pb-2{padding-bottom:calc(var(--spacing)*2)}.text-center{text-align:center}.text-left{text-align:left}.text-right{text-align:right}.text-base{font-size:var(--text-base);line-height:var(--tw-leading,var(--text-base--line-height))}.text-sm{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.font-bold{--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}.font-medium{--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}.font-normal{--tw-font-weight:var(--font-weight-normal);font-weight:var(--font-weight-normal)}.font-semibold{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.text-\[var\(--foreground\)\]{color:var(--foreground)}.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground)}.text-\[var\(--primary\)\]{color:var(--primary)}.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground)}.text-\[var\(--secondary-foreground\)\]{color:var(--secondary-foreground)}.text-\[var\(--warning\)\]{color:var(--warning)}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal,)var(--tw-slashed-zero,)var(--tw-numeric-figure,)var(--tw-numeric-spacing,)var(--tw-numeric-fraction,)}.accent-\[var\(--primary\)\]{accent-color:var(--primary)}.opacity-40{opacity:.4}.opacity-60{opacity:.6}.shadow-lg{--tw-shadow:0 10px 15px -3px var(--tw-shadow-color,#0000001a),0 4px 6px -4px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.outline{outline-style:var(--tw-outline-style);outline-width:1px}.filter{filter:var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var(--tw-saturate,)var(--tw-sepia,)var(--tw-drop-shadow,)}.transition{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to,opacity,box-shadow,transform,translate,scale,rotate,filter,-webkit-backdrop-filter,backdrop-filter,display,content-visibility,overlay,pointer-events;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.outline-none{--tw-outline-style:none;outline-style:none}@media (hover:hover){.hover\:bg-\[var\(--secondary\)\]:hover{background-color:var(--secondary)}.hover\:text-\[var\(--error\)\]:hover{color:var(--error)}.hover\:opacity-90:hover{opacity:.9}}@media (min-width:40rem){.sm\:col-span-2{grid-column:span 2/span 2}.sm\:col-span-3{grid-column:span 3/span 3}.sm\:col-span-5{grid-column:span 5/span 5}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-nowrap{flex-wrap:nowrap}}@media (min-width:48rem){.md\:col-span-2{grid-column:span 2/span 2}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:64rem){.lg\:sticky{position:sticky}.lg\:top-4{top:calc(var(--spacing)*4)}.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}}@property --tw-rotate-x{syntax:"*";inherits:false}@property --tw-rotate-y{syntax:"*";inherits:false}@property --tw-rotate-z{syntax:"*";inherits:false}@property --tw-skew-x{syntax:"*";inherits:false}@property --tw-skew-y{syntax:"*";inherits:false}@property --tw-space-y-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-divide-y-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-font-weight{syntax:"*";inherits:false}@property --tw-ordinal{syntax:"*";inherits:false}@property --tw-slashed-zero{syntax:"*";inherits:false}@property --tw-numeric-figure{syntax:"*";inherits:false}@property --tw-numeric-spacing{syntax:"*";inherits:false}@property --tw-numeric-fraction{syntax:"*";inherits:false}@property --tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-shadow-color{syntax:"*";inherits:false}@property --tw-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:"*";inherits:false}@property --tw-inset-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-ring-color{syntax:"*";inherits:false}@property --tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:"*";inherits:false}@property --tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:"*";inherits:false}@property --tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-outline-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-blur{syntax:"*";inherits:false}@property --tw-brightness{syntax:"*";inherits:false}@property --tw-contrast{syntax:"*";inherits:false}@property --tw-grayscale{syntax:"*";inherits:false}@property --tw-hue-rotate{syntax:"*";inherits:false}@property --tw-invert{syntax:"*";inherits:false}@property --tw-opacity{syntax:"*";inherits:false}@property --tw-saturate{syntax:"*";inherits:false}@property --tw-sepia{syntax:"*";inherits:false}@property --tw-drop-shadow{syntax:"*";inherits:false}@property --tw-drop-shadow-color{syntax:"*";inherits:false}@property --tw-drop-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-drop-shadow-size{syntax:"*";inherits:false}
+:root {
+  color-scheme: light;
+  --background: #f7f2e9;
+  --card: #fffdf9;
+  --border: #e5d9cb;
+  --card-border: var(--border);
+  --foreground: #241d1b;
+  --muted-foreground: #6e625b;
+  --primary: #752737;
+  --primary-foreground: #fffaf3;
+  --secondary: #f1e7da;
+  --secondary-foreground: #4d3230;
+  --accent: #a27842;
+  --success: #286244;
+  --warning: #8a4f14;
+  --error: #a22c35;
+  --oxblood: #461a23;
+  --oxblood-deep: #321219;
+  --gold-light: #e1be87;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Noto Serif CJK TC", "Songti TC", "Yu Mincho", serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans CJK TC", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
+  --page-width: 74rem;
+  --side-inset: clamp(.875rem, 3vw, 2rem);
+}
+
+:lang(ja) {
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif;
+  --serif: "Iowan Old Style", Georgia, "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+}
+
+html {
+  scroll-padding: 1rem 0 8rem;
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: var(--sans);
+  background: linear-gradient(180deg, #eee1d2 0, var(--background) 28rem);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select { font-family: inherit; }
+button:not(:disabled) { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, .planner-action:focus-within {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+button:disabled { cursor: default; }
+.hidden { display: none !important; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+input[type="number"] { appearance: textfield; }
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
+
+.planner {
+  width: min(100%, var(--page-width));
+  margin-inline: auto;
+  padding: clamp(.875rem, 3vw, 2.1rem) var(--side-inset) calc(9.75rem + env(safe-area-inset-bottom));
+}
+
+.planner-header { margin-block-end: 1.4rem; }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(1.1rem, 2.6vw, 2.3rem);
+  padding: clamp(1.25rem, 4.2vw, 2.8rem) clamp(1.15rem, 4.8vw, 3.3rem) 0;
+  color: #fff6e8;
+  background: linear-gradient(110deg, var(--oxblood-deep), var(--oxblood) 53%, #622a32);
+  border: 1px solid #561f2b;
+  border-radius: 1.25rem;
+  box-shadow: 0 1rem 2.8rem #4b211722;
+}
+
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    repeating-radial-gradient(circle at 92% 120%, transparent 0 17px, #debd8427 18px 19px, transparent 20px 32px);
+  mask-image: linear-gradient(90deg, transparent 36%, #000 93%);
+  content: "";
+  pointer-events: none;
+}
+
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: .5rem;
+  border: 1px solid #e6b87925;
+  border-radius: .95rem;
+  border-block-end: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: clamp(.5rem, 3vw, 1.5rem);
+}
+
+.hero-brand { min-width: 0; }
+.restaurant-name {
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: clamp(.7rem, 1.4vw, .9rem);
+  font-weight: 600;
+  letter-spacing: .145em;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin-block: .3rem .15rem;
+  font: 600 clamp(2.35rem, 6vw, 4rem)/1.07 var(--serif);
+  letter-spacing: .095em;
+}
+
+.hero-description {
+  color: #f5dfca;
+  font-size: clamp(.75rem, 1.65vw, 1rem);
+  letter-spacing: .04em;
+}
+
+.language-switch {
+  display: flex;
+  flex: none;
+  padding: .18rem;
+  gap: .1rem;
+  color: #f3dcc9;
+  border: 1px solid #e1be875e;
+  border-radius: 2rem;
+  background: #2c0e1766;
+}
+
+.language-switch button {
+  min-height: 2.35rem;
+  padding: .22rem clamp(.46rem, 1.25vw, .85rem);
+  border-radius: 2rem;
+  font-size: .75rem;
+  line-height: 1.18;
+  white-space: nowrap;
+}
+
+.language-switch button[aria-pressed="true"] {
+  color: var(--oxblood-deep);
+  background: #f2d5ab;
+  font-weight: 700;
+}
+
+.hero button:focus-visible, #mobile-bar button:focus-visible { outline-color: var(--gold-light); }
+
+.planner-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(.2rem, 1vw, .85rem);
+  border-block-start: 1px solid #e1be8748;
+}
+
+.planner-nav .tab-btn {
+  min-height: 2.9rem;
+  padding: .5rem clamp(.3rem, 1.15vw, .85rem);
+  color: #f1dccb;
+  background: transparent;
+  border-block-end: 2px solid transparent;
+  font-size: .78rem;
+  font-weight: 560;
+  white-space: nowrap;
+}
+
+.planner-nav .tab-btn[aria-current="page"] {
+  color: #fff9ef;
+  border-block-end-color: var(--gold-light);
+  font-weight: 730;
+}
+.planner-nav .tab-btn:hover { background: #fff8ef0b; }
+#saved-count-badge {
+  display: inline-flex;
+  min-width: 1.2rem;
+  justify-content: center;
+  padding: 0 .25rem;
+  margin-inline-start: .2rem;
+  color: #f6dfbd;
+  background: #fff5eb18;
+  border-radius: 1rem;
+  font-size: .65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.42fr) minmax(0, .8fr);
+  gap: .8rem;
+  margin-block: .95rem .65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-dashboard > div {
+  min-width: 0;
+  padding: clamp(.9rem, 2vw, 1.3rem);
+  border: 1px solid var(--border);
+  border-radius: .95rem;
+  background: var(--card);
+  box-shadow: 0 .22rem .75rem #42291a0a;
+}
+
+.budget-dashboard .budget-grand {
+  container-type: inline-size;
+  background: radial-gradient(ellipse at top right, #fcf1de, #f5e7d3);
+  border-color: #dfc9ad;
+}
+.budget-grand-eyebrow {
+  color: #69492f;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.budget-grand-value {
+  display: block;
+  margin-block: .1rem .25rem;
+  color: var(--oxblood-deep);
+  font: 600 clamp(1.8rem, 3.1vw, 2.75rem)/1.16 var(--serif);
+  font-size: clamp(1rem, min(14cqi, calc(148cqi / var(--total-length, 11))), 3.2rem);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+
+.budget-grand-details, .budget-main-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .85rem;
+  row-gap: .2rem;
+  color: var(--muted-foreground);
+  font-size: .76rem;
+}
+
+.budget-grand-details strong, .budget-main-meta strong, .budget-dessert-meta strong,
+.budget-breakdown strong, .budget-dessert-detail strong { color: var(--foreground); }
+#kpi-grand-remaining, #kpi-remaining-box { font-weight: 700; }
+#kpi-grand-remaining[data-over="true"] { color: var(--error); }
+#kpi-grand-remaining[data-over="false"] { color: var(--success); }
+.budget-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3rem .5rem;
+  color: var(--muted-foreground);
+  font-size: .78rem;
+  font-weight: 650;
+}
+.budget-pill {
+  display: inline-block;
+  padding: .15rem .4rem;
+  border-radius: 1rem;
+  font-size: .65rem;
+  white-space: nowrap;
+}
+.budget-main-amount {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 .35rem;
+}
+.budget-main-amount > strong, .budget-dessert-value {
+  font: 650 clamp(1.45rem, 2.5vw, 2rem)/1.25 var(--serif);
+  letter-spacing: -.015em;
+}
+
+.budget-cap { color: var(--muted-foreground); font-size: .82rem; }
+.budget-track {
+  height: .33rem;
+  border-radius: 1rem;
+  margin-block: .62rem .44rem;
+  overflow: hidden;
+  background: var(--secondary);
+}
+#budget-progress {
+  height: 100%;
+  border-radius: 1rem;
+  background-color: var(--success);
+  transition: width .22s ease, background-color .2s ease;
+}
+
+.budget-breakdown, .budget-footnotes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .65rem;
+  color: var(--muted-foreground);
+  font-size: .72rem;
+}
+.budget-footnotes { margin-block-start: .22rem; }
+#bk-tbd-badge { color: var(--warning); font-weight: 650; }
+.budget-dessert-value { display: block; margin-block: .16rem .1rem; }
+.budget-dessert-meta, .budget-dessert-detail { color: var(--muted-foreground); font-size: .76rem; }
+.budget-dessert-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .5rem;
+  margin-block-start: .55rem;
+  padding-block-start: .55rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.budget-settings {
+  border: 1px solid var(--border);
+  border-radius: .85rem;
+  background: var(--card);
+}
+#toggle-settings-btn {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  width: 100%;
+  min-height: 2.8rem;
+  padding: .52rem .82rem;
+  border-radius: inherit;
+  color: var(--primary);
+  font-size: .82rem;
+  font-weight: 700;
+  text-align: start;
+}
+#toggle-settings-btn .chevron { margin-inline-start: auto; margin-inline-end: .24rem; }
+#toggle-settings-btn[aria-expanded="true"] .chevron { transform: rotate(225deg); }
+#toggle-settings-btn:hover { background: var(--secondary); }
+.settings-icon {
+  position: relative;
+  width: .9rem;
+  height: .7rem;
+  border-block: 1px solid currentColor;
+}
+.settings-icon::before, .settings-icon::after {
+  position: absolute;
+  width: .27rem;
+  height: .27rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: var(--card);
+  content: "";
+}
+.settings-icon::before { inset: -.17rem auto auto .2rem; }
+.settings-icon::after { inset: auto .2rem -.17rem auto; }
+.chevron {
+  width: .45rem;
+  height: .45rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+#settings-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .75rem;
+  padding: .75rem .85rem .85rem;
+  border-block-start: 1px solid var(--border);
+}
+.settings-field {
+  display: grid;
+  min-width: 0;
+  gap: .25rem;
+  align-content: end;
+  color: var(--muted-foreground);
+  font-size: .73rem;
+}
+.settings-input, .settings-rate-top, .rate-presets {
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+}
+.settings-input {
+  padding-inline: .55rem;
+  border: 1px solid var(--border);
+  border-radius: .45rem;
+  background: var(--background);
+  white-space: nowrap;
+}
+.settings-input input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.48rem;
+  font-size: 1rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--foreground);
+}
+.settings-rate-top { justify-content: space-between; flex-wrap: wrap; }
+.rate-preset { min-width: 2rem; border: 1px solid var(--border); border-radius: .27rem; font-size: .66rem; }
+
+.menu-browser { display: grid; gap: .95rem; }
+.menu-toolbar, #cart-panel {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--card);
+  box-shadow: 0 .2rem .65rem #42291a0b;
+}
+.menu-toolbar { display: grid; gap: .65rem; padding: .85rem; }
+.menu-search-row {
+  display: flex;
+  gap: .55rem;
+  align-items: stretch;
+}
+.menu-search-control {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  align-items: center;
+  gap: .65rem;
+  padding-inline: .77rem;
+  border: 1px solid var(--border);
+  border-radius: .6rem;
+  background: var(--background);
+}
+.menu-search-control:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+.menu-search-control input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.55rem;
+  outline: none;
+  font-size: .9rem;
+}
+.menu-search-control input::-webkit-search-cancel-button { display: none; }
+.search-icon {
+  position: relative;
+  flex: none;
+  width: .72rem;
+  height: .72rem;
+  border: 1.35px solid currentColor;
+  border-radius: 50%;
+  color: var(--muted-foreground);
+}
+.search-icon::after {
+  position: absolute;
+  width: .32rem;
+  height: 1.35px;
+  right: -.22rem;
+  bottom: -.12rem;
+  background: currentColor;
+  transform: rotate(45deg);
+  content: "";
+}
+#clear-search { min-width: 2rem; min-height: 2.5rem; color: var(--muted-foreground); }
+.filter-chip {
+  flex: 0 0 auto;
+  padding: .38rem .72rem;
+  min-height: 2.65rem;
+  border: 1px solid var(--border);
+  border-radius: .6rem;
+  color: var(--foreground);
+  background: var(--background);
+  font-size: .78rem;
+  font-weight: 650;
+}
+.filter-chip:hover { filter: brightness(.96); }
+
+#category-strip { display: flex; flex-wrap: wrap; gap: .32rem; padding: 0; }
+#category-strip .cat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  min-height: 2rem;
+  border-radius: .35rem;
+  border-color: var(--border);
+  padding: .3rem .57rem;
+  color: var(--foreground);
+  background: var(--background);
+  font-size: .74rem;
+}
+#category-strip .cat-btn:hover { background: var(--secondary); }
+#category-strip .cat-btn[aria-pressed="true"] {
+  color: var(--primary-foreground);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.category-count {
+  min-width: 1.08rem;
+  padding-inline: .22rem;
+  color: inherit;
+  background: #a979592e;
+  border-radius: 1rem;
+  font-size: .63rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.cat-btn[aria-pressed="true"] .category-count { background: #fffdf63b; }
+.category-field { display: none; }
+.category-control { position: relative; display: block; min-width: 0; }
+.category-control .chevron {
+  position: absolute;
+  right: .8rem;
+  top: 48%;
+  color: var(--primary);
+  pointer-events: none;
+}
+#category-select {
+  width: 100%;
+  min-height: 2.65rem;
+  appearance: none;
+  padding: .4rem 2rem .4rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: .56rem;
+  color: var(--foreground);
+  background: var(--background);
+  font-size: .88rem;
+  font-weight: 650;
+}
+
+.menu-group, .drink-group {
+  border-color: var(--border);
+  border-radius: .9rem;
+  box-shadow: 0 .2rem .75rem #42291a0b;
+}
+.group-header {
+  min-height: 3rem;
+  padding: .6rem .9rem;
+  background: #f0e5d6;
+}
+.group-header h3 {
+  color: var(--oxblood);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 680;
+  letter-spacing: .035em;
+}
+.menu-row { min-height: 4.25rem; padding: .65rem .9rem; }
+.menu-row.is-selected { background: #faf0e7; box-shadow: inset .17rem 0 #b97b54; }
+.dish-name { color: var(--foreground); font-size: .94rem; font-weight: 690; }
+.dish-notes { color: var(--muted-foreground); font-size: .76rem; line-height: 1.45; }
+.preorder-note { color: var(--warning); }
+.dish-price label { max-width: 100%; flex-wrap: wrap; }
+.line-total { color: var(--primary); }
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.qty-stepper button, .menu-row [data-item-set], .drink-group [data-drink-step] {
+  display: inline-grid;
+  place-content: center;
+  min-width: 2.6rem;
+  min-height: 2.62rem;
+  padding: .2rem;
+  color: var(--primary);
+  font-size: 1.12rem;
+  font-weight: 680;
+}
+.qty-stepper button:focus-visible { outline-offset: -3px; }
+.qty-stepper button:disabled { opacity: .44; }
+.menu-row [data-item-set] { min-width: 2.32rem; font-size: .79rem; }
+.menu-row [data-market-price] { min-height: 2.6rem; max-width: 100%; font-size: 1rem; }
+.drink-group button { min-height: 2.2rem; }
+.drink-group input { min-width: 0; min-height: 2.45rem; font-size: .95rem; }
+
+#cart-panel { padding: 1rem; }
+#cart-panel h2 { color: var(--oxblood); font-family: var(--serif); font-size: 1.1rem; }
+#cart-panel input, #mobile-cart-inner input { min-height: 2.5rem; font-size: .94rem; }
+#cart-panel [data-action], #mobile-cart-inner [data-action], .planner-action { min-height: 2.38rem; }
+.planner-subpanel { box-shadow: 0 .2rem .75rem #42291a0b; }
+
+#mobile-bar {
+  position: fixed;
+  z-index: 30;
+  inset: auto 0 0;
+  padding: .65rem var(--side-inset) calc(.65rem + env(safe-area-inset-bottom));
+  color: var(--primary-foreground);
+  background: var(--oxblood-deep);
+  border-block-start: 1px solid #c39258;
+  box-shadow: 0 -.4rem 2rem #38212526;
+}
+.live-budget-inner {
+  width: min(100%, calc(var(--page-width) - var(--side-inset) * 2));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .48rem 1rem;
+}
+.live-budget-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1rem;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.live-total { color: #fff8ed; font-size: 1.04rem; font-weight: 750; }
+.live-total-label { margin-inline-end: .35rem; color: #f5e6d5; font-size: .77rem; font-weight: 560; }
+.live-balance { color: #e8c896; font-size: .85rem; font-weight: 620; }
+.live-balance[data-over="false"] { color: #c7e6ce; }
+.live-balance[data-over="true"] { color: #ffbac0; }
+.live-estimate-note { color: #efc895; font-size: .75rem; }
+#open-drawer-btn {
+  display: none;
+  min-height: 2.8rem;
+  padding: .38rem .68rem;
+  flex: none;
+  border-radius: .52rem;
+  color: var(--oxblood-deep);
+  background: #f0d3aa;
+  font-size: .78rem;
+  font-weight: 730;
+}
+#open-drawer-btn:hover { background: #f7e0bf; }
+.drawer-sheet {
+  max-height: 85vh;
+  max-height: 85dvh;
+  padding-block-end: calc(1.1rem + env(safe-area-inset-bottom));
+  color: var(--foreground);
+  overscroll-behavior: contain;
+}
+.drawer-open { overflow: hidden; }
+#close-drawer-btn { min-height: 2.5rem; }
+
+@media (max-width: 1023px) {
+  #cart-panel { display: none; }
+  #open-drawer-btn { display: inline-flex; align-items: center; gap: .3rem; }
+}
+
+@media (max-width: 800px) {
+  .budget-dashboard { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .budget-grand { grid-column: 1 / -1; }
+  .category-field { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .65rem; align-items: center; color: var(--muted-foreground); font-size: .76rem; font-weight: 650; }
+  #category-strip { display: none; }
+  #settings-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 599px) {
+  .planner-header { margin-block-end: 1.15rem; }
+  .hero { border-radius: 1rem; }
+  .hero::after { border-radius: .7rem; }
+  .budget-dashboard { gap: .5rem; margin-block: .62rem .5rem; }
+  .budget-dashboard > div { padding: .7rem; border-radius: .72rem; }
+  .budget-main-meta, .budget-dessert-meta, .budget-dessert-detail { font-size: .71rem; }
+  .budget-heading { font-size: .73rem; }
+  .budget-grand-details strong { white-space: nowrap; }
+  .budget-main-amount { column-gap: .25rem; }
+  .budget-cap { font-size: .72rem; }
+  .budget-breakdown, .budget-footnotes { font-size: .68rem; gap: .15rem .4rem; }
+  .menu-toolbar { gap: .5rem; padding: .66rem; }
+  .menu-search-row { gap: .4rem; }
+  .menu-search-control input, #category-select, #cart-panel input, #mobile-cart-inner input, .drink-group input { font-size: 1rem; }
+  .filter-chip { padding-inline: .5rem; font-size: .74rem; }
+  .menu-row { padding: .58rem .65rem; }
+  .dish-name { font-size: .89rem; }
+  .drink-row > :first-child { flex-basis: 100%; }
+  .live-budget-amounts { display: block; }
+  .live-total { font-size: .97rem; }
+  .live-balance { font-size: .77rem; }
+}
+
+@media (max-width: 365px) {
+  .hero { padding-inline: .9rem; }
+  .hero-top { gap: .3rem; }
+  .planner-nav .tab-btn { padding-inline: .23rem; font-size: .72rem; }
+  .restaurant-name { letter-spacing: .09em; }
+  .language-switch button { padding-inline: .4rem; }
+  .live-budget-inner { gap: .35rem; }
+  .live-total { font-size: .9rem; }
+  .live-total-label { display: block; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; }
+}
+
+.drawer-budget {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem .8rem;
+  padding: .6rem .75rem;
+  border-radius: .55rem;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+}
+.drawer-budget strong { color: var(--oxblood-deep); }
+.drawer-budget .drawer-balance[data-over="false"] { color: var(--success); }
+.drawer-budget .drawer-balance[data-over="true"] { color: var(--error); }
+
+  </style>
+</head>
+<body>
+  <div id="app" class="planner">
+    <header class="planner-header">
+      <div class="hero">
+        <div class="hero-top">
+          <div class="hero-brand">
+            <p class="restaurant-name" lang="en">The Legacy House</p>
+            <h1>彤福軒</h1>
+            <p class="hero-description">晚市點菜與預算助手</p>
+          </div>
+          <div class="language-switch" role="group" aria-label="語言">
+            <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true">繁中</button>
+            <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+          </div>
+        </div>
+        <nav class="planner-nav" aria-label="頁面導覽">
+          <button type="button" data-tab="menu" class="tab-btn">點菜選單</button>
+          <button type="button" data-tab="saved" class="tab-btn">已保存 <span id="saved-count-badge">0</span></button>
+          <button type="button" data-tab="summary" class="tab-btn">同事匯總</button>
+        </nav>
+      </div>
+
+      <section class="budget-dashboard" aria-label="預算概覽">
+        <div class="budget-grand">
+          <div class="budget-grand-eyebrow">預計總額（含甜品）</div>
+          <strong class="budget-grand-value" id="kpi-grand-total">HK$0</strong>
+          <div class="budget-grand-details">
+            <span>人均 <strong id="kpi-grand-pp">HK$0</strong></span>
+            <span id="kpi-grand-remaining"></span>
+          </div>
+        </div>
+        <div class="budget-main">
+          <div class="budget-heading">
+            <span>正餐（含酒水、茶位及服務費）</span>
+            <span id="budget-status-pill" class="budget-pill"></span>
+          </div>
+          <div class="budget-main-amount">
+            <strong id="kpi-main-total">HK$0</strong>
+            <span class="budget-cap">/ <span id="kpi-cap-total">HK$13,000</span></span>
+          </div>
+          <div class="budget-main-meta">
+            <span id="kpi-remaining-box"></span>
+            <span>人均 <strong id="kpi-main-pp">HK$0</strong> / <span id="kpi-cap-pp">HK$1,300</span></span>
+          </div>
+          <div class="budget-track" aria-hidden="true"><div id="budget-progress" style="width:0%"></div></div>
+          <div class="budget-breakdown">
+            <span>菜品 <strong id="bk-food">$0</strong></span>
+            <span>酒水 <strong id="bk-drinks">$0</strong></span>
+            <span>茶位 <strong id="bk-tea">$500</strong></span>
+            <span>服務費 <strong id="bk-main-fee">$55</strong></span>
+          </div>
+          <div class="budget-footnotes">
+            <span id="bk-pretax-room"></span>
+            <span id="bk-tbd-badge" class="hidden"></span>
+          </div>
+        </div>
+        <div class="budget-dessert">
+          <div class="budget-heading">甜品（另算）</div>
+          <strong class="budget-dessert-value" id="kpi-dessert-total">HK$0</strong>
+          <div class="budget-dessert-meta">人均 <strong id="kpi-dessert-pp">HK$0</strong></div>
+          <div class="budget-dessert-detail">
+            <span>甜品原價＋服務費</span>
+            <strong id="bk-dessert-detail">$0 + $0</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="budget-settings">
+        <button id="toggle-settings-btn" type="button" aria-controls="settings-bar" aria-expanded="false">
+          <span class="settings-icon" aria-hidden="true"></span>
+          <span>預算設定</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </button>
+        <div id="settings-bar" class="hidden">
+          <label class="settings-field">
+            <span>用餐人數</span>
+            <div class="settings-input">
+              <input id="cfg-guests" type="number" min="1" max="100" value="10" inputmode="numeric">
+              <span>人</span>
+            </div>
+          </label>
+          <label class="settings-field">
+            <span>每位預算上限</span>
+            <div class="settings-input">
+              <span>HK$</span>
+              <input id="cfg-budget-pp" type="number" min="0" step="50" value="1300" inputmode="decimal">
+            </div>
+          </label>
+          <label class="settings-field">
+            <span>每位茶位費</span>
+            <div class="settings-input">
+              <span>HK$</span>
+              <input id="cfg-tea-pp" type="number" min="0" step="5" value="50" inputmode="decimal">
+              <span id="cfg-tea-total-hint">=$500</span>
+            </div>
+          </label>
+          <div class="settings-field">
+            <div class="settings-rate-top">
+              <label for="cfg-service-rate">服務費率</label>
+              <div class="rate-presets">
+                <button type="button" data-rate="10" class="rate-preset">10%</button>
+                <button type="button" data-rate="11" class="rate-preset" title="原表備註：加一及額外1%">11%</button>
+              </div>
+            </div>
+            <div class="settings-input">
+              <input id="cfg-service-rate" type="number" min="0" max="30" step="0.5" value="11" inputmode="decimal">
+              <span>%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="view-menu" class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+      <section class="menu-browser lg:col-span-8 min-w-0" aria-label="點菜選單">
+        <div class="menu-toolbar">
+          <div class="menu-search-row">
+            <div class="menu-search-control">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="menu-search" type="search" placeholder="搜尋菜名、備註或類別…" aria-label="搜尋菜單">
+              <button id="clear-search" type="button" class="hidden" aria-label="清除搜尋">✕</button>
+            </div>
+            <button id="flt-selected" type="button" class="filter-chip">僅看已選</button>
+          </div>
+          <label class="category-field">
+            <span>菜單分類</span>
+            <span class="category-control">
+              <select id="category-select"></select>
+              <span class="chevron" aria-hidden="true"></span>
+            </span>
+          </label>
+          <div id="category-strip" class="flex items-center" role="group" aria-label="菜單分類"></div>
+        </div>
+
+        <div id="menu-list" class="space-y-3"></div>
+      </section>
+
+      <aside id="cart-panel" class="lg:col-span-4 lg:sticky lg:top-4" aria-label="已選明細">
+        <div id="cart-inner"></div>
+      </aside>
+    </main>
+
+    <section id="view-saved" class="hidden space-y-3">
+      <div class="planner-subpanel bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base font-semibold">已保存菜單 / 同事方案管理</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">方案儲存在目前瀏覽器。可匯入同事傳回的 JSON 檔案，再到同事匯總比較。</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <label class="planner-action cursor-pointer px-3 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition">
+            匯入同事 JSON（可多選）
+            <input id="import-json-input" type="file" accept=".json,application/json" multiple class="sr-only">
+          </label>
+          <button id="export-all-json-btn" type="button" class="planner-action px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium hover:opacity-90 transition">
+            匯出全部方案 JSON
+          </button>
+        </div>
+      </div>
+      <div id="saved-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+
+    <section id="view-summary" class="hidden space-y-4">
+      <div class="planner-subpanel bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-semibold">同事選擇匯總與口味統計</h2>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">勾選要納入統計的方案，再查看熱門菜及忌口備註。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <label class="flex items-center gap-1.5 border border-[var(--border)] rounded-lg px-2 py-1 bg-[var(--background)]">
+              <span class="text-[var(--muted-foreground)]">最低票數</span>
+              <input id="merge-min-votes" type="number" min="1" value="2" class="w-10 text-center bg-transparent outline-none font-medium tabular-nums">
+            </label>
+            <button id="generate-final-btn" type="button" class="planner-action px-3 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90 transition">
+              帶入熱門菜至點菜單
+            </button>
+            <button id="export-summary-csv-btn" type="button" class="planner-action px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium hover:opacity-90 transition">
+              匯出匯總 CSV
+            </button>
+            <button id="copy-summary-text-btn" type="button" class="planner-action px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium hover:opacity-90 transition">
+              複製匯總報告
+            </button>
+          </div>
+        </div>
+        <div id="summary-plan-selector" class="flex flex-wrap gap-2 pt-2 border-t border-[var(--border)] text-xs"></div>
+      </div>
+      <div id="summary-content" class="space-y-4"></div>
+    </section>
+  </div>
+
+  <div id="mobile-bar">
+    <div class="live-budget-inner">
+      <div class="live-budget-amounts" role="status" aria-live="polite" aria-atomic="true">
+        <div class="live-total"><span class="live-total-label">預計總額（含甜品）</span> <strong id="mob-total"></strong></div>
+        <div id="mob-sub" class="live-balance"></div>
+        <div id="live-estimate-note" class="live-estimate-note hidden"></div>
+      </div>
+      <button id="open-drawer-btn" type="button" aria-controls="mobile-drawer" aria-expanded="false">已選明細 <span aria-hidden="true">↑</span></button>
+    </div>
+  </div>
+
+  <div id="mobile-drawer" class="hidden lg:hidden fixed inset-0 z-40 bg-black/50 flex items-end" role="dialog" aria-modal="true" aria-labelledby="drawer-heading">
+    <div class="drawer-sheet w-full overflow-y-auto bg-[var(--card)] border-t border-[var(--border)] rounded-t-2xl p-4 space-y-3">
+      <div class="flex items-center justify-between pb-2 border-b border-[var(--border)]">
+        <span id="drawer-heading" class="font-semibold text-sm">已選明細及方案</span>
+        <button id="close-drawer-btn" type="button" class="text-xs px-2.5 py-1 rounded-lg border border-[var(--border)]">關閉 ✕</button>
+      </div>
+      <div id="mobile-cart-inner"></div>
+    </div>
+  </div>
+  <div id="toast" class="hidden fixed top-4 right-4 z-50 max-w-xs px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] shadow-lg text-xs font-medium" role="status"></div>
+  <script>
+    const JAPANESE_UI = {
+  "彤福軒 · 聚餐選菜與預算助手": "彤福軒｜会食メニュー・予算プランナー",
+  "彤福軒 · 晚市聚餐點菜與預算助手": "彤福軒｜ディナーメニュー・予算プランナー",
+  "正餐＋酒水＋茶位＋服務費計入預算上限；甜品獨立另算（Buffer）": "お食事の予算には料理、ドリンク、お茶代、サービス料が含まれます。デザートは別計算です。",
+  "預算設定 ▾": "予算設定 ▾",
+  "預算設定": "予算設定",
+  "點菜選單": "メニュー選び",
+  "已保存": "保存済み",
+  "同事匯總": "みんなの集計",
+  "用餐人數": "人数",
+  "人": "名",
+  "位": "名",
+  "每位預算上限（含茶/酒/費）": "1名あたりの予算（諸費用込み）",
+  "茶位費 / 每位（可調）": "1名あたりのお茶代",
+  "服務費率": "サービス料率",
+  "原表備註：加一及額外1%": "元のメニューに基づく設定。サービス料10%と追加料金1%。",
+  "% (原表加一+1%)": "%（元の設定は10%＋1%）",
+  "正餐預算總計（含酒水＋茶位＋服務費）": "お食事の合計（ドリンク・お茶代・サービス料込み）",
+  "人均": "1名あたり",
+  "菜品": "料理",
+  "酒水": "ドリンク",
+  "茶位": "お茶代",
+  "服務費": "サービス料",
+  "甜品另算（Buffer，不計上限）": "デザート（別計算）",
+  "獨立預算": "別予算",
+  "甜品原價＋服務費": "デザート代＋サービス料",
+  "全場預計總帳單（含甜品）": "お会計の目安（デザート込み）",
+  "搜尋菜名、備註或類別...": "料理名・備考・カテゴリーで検索",
+  "僅看已選": "選択済みのみ",
+  "隱藏「不選」": "「選択対象外」を非表示",
+  "已保存菜單 / 同事方案管理": "保存済みのメニュープラン",
+  "本地自動保存；可批次匯入不同同事傳回的 JSON 檔案，再到「同事匯總」比較口味。": "プランはこの端末に自動保存されます。同僚から受け取ったJSONを取り込むと「みんなの集計」で比較できます。",
+  "📥 匯入同事 JSON（可多選）": "📥 同僚のJSONを取り込む（複数選択可）",
+  "📦 匯出全部方案 JSON": "📦 全プランをJSONで出力",
+  "同事選擇匯總與口味統計": "みんなが選んだ料理の集計",
+  "勾選要納入統計的同事方案，查看高票熱門菜與忌口備註，並一鍵生成最終定稿菜單。": "集計するプランを選ぶと、人気の料理や食事の希望を確認できます。人気の料理をメニューに反映できます。",
+  "門檻 ≥": "必要票数 ≥",
+  "票": "票",
+  "✨ 一鍵帶入熱門菜至點菜單": "✨ 人気の料理をメニューに反映",
+  "📊 匯出匯總 CSV": "📊 集計をCSVで出力",
+  "📋 複製匯總報告": "📋 集計結果をコピー",
+  "正餐 HK$0 / $13,000": "お食事 HK$0 / $13,000",
+  "甜品另算 HK$0 · 已選 0 項": "デザート HK$0（別計算）・選択済み 0品",
+  "已選明細 / 保存匯出": "選択内容・保存",
+  "當前方案明細與操作": "現在のメニュープラン",
+  "關閉 ✕": "閉じる ✕",
+  "超支": "予算超過",
+  "已超支": "予算超過",
+  "需刪減菜品/酒水標價約": "料理・ドリンクの表示価格で減額が必要な目安",
+  "接近上限": "予算に近づいています",
+  "剩餘": "予算残額",
+  "菜單標價還可點約": "表示価格で追加注文できる目安",
+  "預算內": "予算内",
+  "⚠ 待報價": "⚠ 価格未確定",
+  "項未計": "件は概算に未反映",
+  "(人均": "（1名あたり",
+  "正餐": "お食事",
+  "甜品另算": "デザート（別計算）",
+  "· 已選": "・選択済み",
+  "已選": "選択済み",
+  "項": "件",
+  "全部": "すべて",
+  "主廚推介": "シェフのおすすめ",
+  "前菜": "前菜",
+  "明爐燒烤": "広東式ロースト",
+  "湯": "スープ",
+  "燕窩": "ツバメの巣",
+  "鮑魚及海味": "アワビ・海産乾物",
+  "游水海鮮": "活魚介",
+  "海鮮": "魚介料理",
+  "肉類": "肉料理",
+  "家禽": "鶏・鴨料理",
+  "豆腐及蔬菜": "豆腐・野菜料理",
+  "粉麵飯": "麺・ご飯もの",
+  "甜品": "デザート",
+  "🍷 酒水(計上限)": "🍷 ドリンク",
+  "🍮 甜品(另算)": "🍮 デザート",
+  "紅／白葡萄酒": "赤・白ワイン",
+  "香檳／氣泡酒": "シャンパン・スパークリングワイン",
+  "精釀／生啤": "クラフトビール・生ビール",
+  "無酒精特調／果汁／汽水": "ノンアルコールカクテル・ジュース・炭酸飲料",
+  "自帶酒水開瓶費": "持ち込み料",
+  "酒水預估打包預算": "ドリンク代の概算枠",
+  "份": "皿",
+  "每位": "1名分",
+  "半隻": "半羽",
+  "一隻": "1羽",
+  "隻": "羽",
+  "半份": "半量",
+  "件": "個",
+  "只": "羽",
+  "半": "半分",
+  "兩": "両",
+  "瓶": "本",
+  "杯": "杯",
+  "尚未新增酒水項目。酒水金額與服務費會計入 1,300/人 正餐預算上限。": "ドリンクはまだ追加されていません。ドリンク代とサービス料はお食事の予算に含まれます。",
+  "尚未新增酒水項目。": "ドリンクはまだ追加されていません。",
+  "單價 HK$": "単価 HK$",
+  "刪除": "削除",
+  "🍷 酒水與飲品": "🍷 ドリンク",
+  "酒水與飲品": "ドリンク",
+  "計入預算上限": "予算に含む",
+  "點快速模板或自訂酒水單價": "候補を選ぶか、ドリンクと単価を入力してください。",
+  "自訂酒水名稱（如：青島啤酒、清酒）": "ドリンク名（例：青島ビール、日本酒）",
+  "單位": "単位",
+  "加入": "追加",
+  "另算 Buffer · 不佔正餐上限": "デザートは別計算",
+  "道": "品",
+  "沒有符合篩選條件的菜品，試試清除搜尋關鍵字或篩選條件。": "該当する料理がありません。検索語や絞り込み条件を変更してください。",
+  "原表備註：不選": "元のメニューの備考：選択対象外",
+  "時價 HK$": "時価 HK$",
+  "填入報價": "価格を入力",
+  "· 小計": "・小計",
+  "· 待報價": "・価格未確定",
+  "設為全員人數": "全員分を選択",
+  "待報價": "価格未確定",
+  "當前菜單方案": "選択中のメニュー",
+  "共": "全",
+  "填寫人 / 方案名稱（方便匯總同事口味）": "お名前・プラン名",
+  "例如：Alice、王小明、最終定稿": "例：田中、最終プラン",
+  "口味偏好 / 忌口備註": "お好み・避けたい食材",
+  "例如：不吃辣、海鮮過敏、想吃烤鴨": "例：辛いものが苦手、魚介アレルギー、鴨のロースト希望",
+  "💾 保存此菜單方案": "💾 このプランを保存",
+  "⬇ 匯出 JSON": "⬇ JSONで出力",
+  "📊 匯出 CSV": "📊 CSVで出力",
+  "📋 複製文字清單": "📋 メニューをテキストでコピー",
+  "🗑 清空重選": "🗑 選択をクリア",
+  "正餐菜品": "料理",
+  "尚未選擇正餐菜品": "料理はまだ選択されていません。",
+  "· 計上限)": "・予算に含む）",
+  "🍮 甜品 Buffer (": "🍮 デザート（",
+  "🍮 甜品 Buffer": "🍮 デザート",
+  "· 另算)": "・別計算）",
+  "(含費)": "（サービス料込み）",
+  "尚未選擇甜品": "デザートはまだ選択されていません。",
+  "尚未保存任何菜單方案。您可以在「點菜選單」填寫同事姓名後點「💾 保存此菜單方案」，或點上方「📥 匯入同事 JSON」。": "保存済みのプランがありません。「メニュー選び」でプランを保存するか、上のボタンで同僚のJSONを取り込んでください。",
+  "未命名方案": "無題のプラン",
+  "人 · 已選": "名・選択済み",
+  "💬 備註：": "💬 備考：",
+  "正餐含酒水茶費": "お食事（ドリンク・お茶代込み）",
+  "甜品另算（含費）": "デザート（別計算・サービス料込み）",
+  "全場": "総額",
+  "載入編輯": "開いて編集",
+  "匯出 JSON": "JSONで出力",
+  "未命名": "無題",
+  "尚無已保存的同事方案。請先在「點菜選單」保存或於「已保存」頁面匯入同事的 JSON。": "集計できるプランがありません。「メニュー選び」で作成するか、「保存済み」から同僚のJSONを取り込んでください。",
+  "納入統計：": "集計対象",
+  "請至少勾選一個方案進行匯總。": "集計するプランを少なくとも1つ選んでください。",
+  "道被點選)": "品が選ばれました）",
+  "份方案參與統計": "件のプランを集計",
+  "暫無被點選的項目": "選ばれた料理はありません。",
+  "菜名 / 類別": "料理名・カテゴリー",
+  "單價": "単価",
+  "票數佔比": "得票率",
+  "建議份數": "おすすめの数量",
+  "選擇同事": "選んだ人",
+  "時價": "時価",
+  "平均": "平均",
+  "💬 同事口味偏好與忌口備註匯總": "💬 お好み・避けたい食材",
+  "目前納入統計的方案沒有填寫特殊忌口備註。": "集計対象のプランに食事の希望は記載されていません。",
+  "🍽 正餐熱門菜品排行（計入預算上限）": "🍽 料理の人気ランキング",
+  "🍮 甜品熱門排行（另算 Buffer）": "🍮 デザートの人気ランキング（別計算）",
+  "請先至少選擇一道菜品或酒水再保存": "料理かドリンクを1品以上選んでから保存してください。",
+  "方案": "プラン",
+  "已保存方案：「": "プランを保存しました「",
+  "彤福軒點菜_": "彤福軒_メニュープラン_",
+  "已匯出 JSON 檔案（可傳給組織者匯入）": "JSONを出力しました。幹事にお送りください。",
+  "彤福軒聚餐菜單明細": "彤福軒 会食メニュー明細",
+  "匯出時間": "出力日時",
+  "每位預算上限(HKD)": "1名あたりの予算（HKD）",
+  "正餐總預算上限(HKD)": "お食事の予算総額（HKD）",
+  "茶位費/位(HKD)": "1名あたりのお茶代（HKD）",
+  "服務費率(%)": "サービス料率（%）",
+  "口味備註": "食事の希望",
+  "歸類": "区分",
+  "類別": "カテゴリー",
+  "菜品/項目名稱": "料理名・項目名",
+  "計價單位": "計算単位",
+  "單價(HKD)": "単価（HKD）",
+  "數量": "数量",
+  "小計(HKD)": "小計（HKD）",
+  "備註": "備考",
+  "甜品(另算Buffer)": "デザート（別計算）",
+  "正餐(計入上限)": "お食事（予算に含む）",
+  "酒水(計入上限)": "ドリンク（予算に含む）",
+  "茶位(計入上限)": "お茶代（予算に含む）",
+  "茗茶茶位費": "お茶代",
+  "費用匯總": "費用の集計",
+  "項目": "項目",
+  "原價小計(HKD)": "サービス料を除く小計（HKD）",
+  "服務費(": "サービス料（",
+  "含費總計(HKD)": "合計・サービス料込み（HKD）",
+  "人均(HKD)": "1名あたり（HKD）",
+  "與上限對比": "予算との差額",
+  "正餐預算池": "お食事",
+  "菜品+酒水+茶位": "料理・ドリンク・お茶代",
+  "甜品Buffer": "デザート",
+  "不計上限": "別予算で計算",
+  "全場總計": "お会計の総額",
+  "正餐+甜品": "お食事・デザート",
+  "菜單": "メニュー",
+  "彤福軒預算表_": "彤福軒_予算明細_",
+  "已匯出 Excel 相容 CSV 檔案": "Excelで開けるCSVを出力しました。",
+  "【彤福軒晚市點菜方案】": "【彤福軒 ディナーメニュープラン】",
+  "人數：": "人数：",
+  "人｜預算上限：": "名｜予算上限：",
+  "/人（共": "/名（全体で",
+  "，含茶位與": "、お茶代と",
+  "% 服務費）": "%のサービス料込み）",
+  "口味/忌口備註：": "お好み・避けたい食材：",
+  "▌正餐菜品（計入上限）：": "▌料理（予算に含む）",
+  "（無）": "（なし）",
+  "時價待報": "時価・価格未確定",
+  "▌酒水（計入上限）：": "▌ドリンク（予算に含む）",
+  "▌正餐小計：菜品": "▌お食事の内訳：料理",
+  "+ 酒水": "+ ドリンク",
+  "+ 茶位": "+ お茶代",
+  "+ 服務費(": "+ サービス料（",
+  "👉 正餐含費總計：": "👉 お食事の合計（サービス料込み）：",
+  "（人均": "（1名あたり",
+  "預算內，剩餘": "予算内・残額",
+  "⚠ 超支": "⚠ 予算超過",
+  "▌甜品（另算 Buffer，不計上限）：": "▌デザート（別計算）",
+  "（暫未選擇）": "（選択なし）",
+  "👉 甜品含費總計：": "👉 デザートの合計（サービス料込み）：",
+  "🧾 全場預計總帳單：": "🧾 お会計の目安：",
+  "請先保存或勾選同事方案": "集計するプランを保存または選択してください。",
+  "彤福軒聚餐同事選擇匯總表": "彤福軒 会食メニュー投票集計",
+  "參與統計方案數：": "集計したプラン数：",
+  "菜名": "料理名",
+  "得票數": "得票数",
+  "得票率": "得票率",
+  "平均建議份數": "おすすめの数量（平均）",
+  "選擇同事名單": "選んだ人",
+  "甜品(另算)": "デザート（別計算）",
+  "正餐(計上限)": "お食事（予算に含む）",
+  "同事忌口與口味備註": "お好み・避けたい食材",
+  "彤福軒_同事口味匯總統計.csv": "彤福軒_メニュー投票集計.csv",
+  "已匯出同事匯總 CSV": "集計をCSVで出力しました。",
+  "沒有可匯總的方案": "集計できるプランがありません。",
+  "沒有達到 ≥": "必要票数の",
+  "票的菜品，請調低門檻": "票に達した料理がありません。必要票数を下げてください。",
+  "匯總定稿 (≥": "投票から作成したプラン（≥",
+  "票)": "票）",
+  "已帶入": "反映した料理：",
+  "道熱門菜品，可直接微調控制預算": "品。予算に合わせて調整できます。",
+  "請輸入酒水名稱": "ドリンク名を入力してください。",
+  "已加入酒水：": "ドリンクを追加しました：",
+  "已複製文字版菜單清單": "メニューをテキストでコピーしました。",
+  "確定要清空當前已選菜品與酒水，重新開始嗎？（已保存的方案不會被刪除）": "現在選択中の料理とドリンクをクリアしますか？保存済みのプランはそのまま残ります。",
+  "已清空當前選擇": "現在の選択をクリアしました。",
+  "已載入方案：「": "プランを開きました「",
+  "確定刪除已保存方案「": "保存済みのプラン「",
+  "」嗎？": "」を削除しますか？",
+  "已刪除方案": "プランを削除しました。",
+  "目前沒有已保存的方案可匯出": "出力できる保存済みのプランがありません。",
+  "彤福軒_全部同事方案備份.json": "彤福軒_全プランバックアップ.json",
+  "已匯出全部": "すべてのプランを出力しました（全",
+  "份方案": "件）",
+  "檔案格式無法解析：": "ファイルを読み込めません：",
+  "成功匯入": "取り込んだプラン：",
+  "份同事方案！": "件",
+  "尚無方案可匯總": "集計できるプランがありません。",
+  "【彤福軒聚餐 · 同事選擇匯總報告】（共": "【彤福軒 会食メニュー投票結果】（全",
+  "份方案）": "件）",
+  "▌正餐熱門排行：": "▌料理の人気ランキング",
+  "▌甜品熱門排行（另算）：": "▌デザートの人気ランキング（別計算）",
+  "▌口味與忌口備註：": "▌お好み・避けたい食材",
+  "已複製同事匯總文字報告": "集計結果をテキストでコピーしました。",
+  "彤福軒": "彤福軒",
+  "晚市點菜與預算助手": "ディナーメニュー・予算プランナー",
+  "語言": "言語",
+  "繁中": "繁中",
+  "日本語": "日本語",
+  "頁面導覽": "ページ切り替え",
+  "預算概覽": "予算の概要",
+  "預計總額（含甜品）": "お会計の目安（デザート込み）",
+  "正餐（含酒水、茶位及服務費）": "お食事（ドリンク・お茶代・サービス料込み）",
+  "甜品（另算）": "デザート（別計算）",
+  "每位預算上限": "1名あたりの予算上限",
+  "每位茶位費": "1名あたりのお茶代",
+  "搜尋菜名、備註或類別…": "料理名・備考・カテゴリーで検索",
+  "搜尋菜單": "メニューを検索",
+  "清除搜尋": "検索をクリア",
+  "菜單分類": "カテゴリー",
+  "已選明細": "選択内容",
+  "方案儲存在目前瀏覽器。可匯入同事傳回的 JSON 檔案，再到同事匯總比較。": "プランはこのブラウザに保存されます。同僚から受け取ったJSONを取り込むと「みんなの集計」で比較できます。",
+  "匯入同事 JSON（可多選）": "同僚のJSONを取り込む（複数選択可）",
+  "匯出全部方案 JSON": "全プランをJSONで出力",
+  "勾選要納入統計的方案，再查看熱門菜及忌口備註。": "集計するプランを選ぶと、人気の料理や食事の希望を確認できます。",
+  "最低票數": "必要票数",
+  "帶入熱門菜至點菜單": "人気の料理をメニューに反映",
+  "匯出匯總 CSV": "集計をCSVで出力",
+  "複製匯總報告": "集計結果をコピー",
+  "已選明細及方案": "選択内容とプラン",
+  "例": "通常盛り",
+  "全隻": "丸ごと1羽",
+  "六件": "6個",
+  "原件": "丸ごと",
+  "原條": "丸ごと1本",
+  "按報價": "見積価格",
+  "每隻": "1羽",
+  "超支 {0}": "予算超過 {0}",
+  "剩餘 {0}": "予算残額 {0}",
+  "{0} 項時價待報，暫未計入": "時価未確定の{0}品は概算に未反映",
+  "需減少菜單標價約 {0}": "表示価格で約{0}の減額が必要",
+  "仍可加點約 {0}（未計服務費）": "追加注文の目安は約{0}（サービス料別）",
+  "總額（含甜品）{0}": "概算（デザート込み）{0}",
+  "{0} 道": "{0}品",
+  "尚未新增酒水項目。酒水金額與服務費會計入 正餐預算。": "ドリンクはまだ追加されていません。ドリンク代とサービス料はお食事の予算に含まれます。",
+  "尚未新增酒水項目。酒水金額與服務費會計入正餐預算。": "ドリンクはまだ追加されていません。ドリンク代とサービス料はお食事の予算に含まれます。",
+  "甜品另計": "デザートは別計算",
+  "將 {0} 設為全員人數": "{0}を全員分にする",
+  "減少 {0}": "{0}の数量を減らす",
+  "增加 {0}": "{0}の数量を増やす",
+  "小計 {0}": "小計 {0}",
+  "正餐菜品（{0} 道）": "お食事（{0}品）",
+  "{0}（含服務費）": "{0}（サービス料込み）",
+  "已選 {0} 項": "{0}品を選択中",
+  "酒水（{0} 項）": "ドリンク（{0}品）",
+  "茶位（{0} 位 × {1}）＋服務費（{2}%）": "お茶代（{0}名 × {1}）＋サービス料（{2}%）",
+  "甜品（{0} 項，另算）": "デザート（{0}品・別計算）",
+  "{0} 人 · 已選 {1} 項": "{0}名・{1}品を選択",
+  "備註：{0}": "備考：{0}",
+  "人均 {0}": "1名あたり {0}",
+  "全場 {0}": "お会計 {0}",
+  "{0} 道菜獲選": "選ばれた料理 {0}品",
+  "共 {0} 份方案參與統計": "{0}件のプランを集計",
+  "平均 {0}": "平均 {0}",
+  "方案 {0}": "プラン {0}",
+  "已保存方案：「{0}」": "プラン「{0}」を保存しました。",
+  "彤福軒點菜_{0}.json": "彤福軒_メニュープラン_{0}.json",
+  "彤福軒預算表_{0}.csv": "彤福軒_予算明細_{0}.csv",
+  "服務費({0}%)": "サービス料（{0}%）",
+  "【彤福軒晚市點菜方案】{0}": "【彤福軒 ディナーメニュープラン】{0}",
+  "人數：{0}人｜預算上限：{1}/人（共 {2}，含茶位與 {3}% 服務費）": "人数：{0}名｜予算：{1}/名（合計 {2}、お茶代・サービス料{3}%込み）",
+  "口味/忌口備註：{0}": "お好み・避けたい食材：{0}",
+  "▌正餐小計：菜品 {0} + 酒水 {1} + 茶位 {2} + 服務費({3}%) {4}": "▌お食事の内訳：料理 {0} ＋ ドリンク {1} ＋ お茶代 {2} ＋ サービス料（{3}%）{4}",
+  "👉 正餐含費總計：{0}（人均 {1}）｜{2}": "お食事の合計（サービス料込み）：{0}（1名あたり {1}）｜{2}",
+  "👉 甜品含費總計：{0}（人均 {1}）": "デザートの合計（サービス料込み）：{0}（1名あたり {1}）",
+  "🧾 全場預計總帳單：{0}（人均 {1}）｜{2}": "お会計の目安：{0}（1名あたり {1}）｜{2}",
+  "參與統計方案數：{0}": "集計したプラン数：{0}",
+  "沒有達到 ≥ {0} 票的菜品，請調低門檻": "{0}票に達した料理がありません。必要票数を下げてください。",
+  "匯總定稿 (≥{0}票)": "投票から作成したプラン（{0}票以上）",
+  "已帶入 {0} 道熱門菜品，可直接微調控制預算": "人気の料理{0}品を反映しました。予算に合わせて調整できます。",
+  "已加入酒水：{0}": "ドリンクを追加しました：{0}",
+  "已載入方案：「{0}」": "プラン「{0}」を開きました。",
+  "確定刪除已保存方案「{0}」嗎？": "保存済みのプラン「{0}」を削除しますか？",
+  "已匯出全部 {0} 份方案": "すべてのプランを出力しました（全{0}件）。",
+  "檔案格式無法解析：{0}": "ファイルを読み込めません：{0}",
+  "成功匯入 {0} 份同事方案！": "プランを{0}件取り込みました。",
+  "【彤福軒聚餐 · 同事選擇匯總報告】（共 {0} 份方案）": "【彤福軒 会食メニュー投票結果】（全{0}件）",
+  "{0}. {1} — {2}/{3}票（{4}）": "{0}. {1} — {2}/{3}票（{4}）",
+  "與預算上限比較": "予算との差額",
+  "連甜品與預算比較": "デザート込みの予算差額",
+  "總預算": "予算総額"
+};
+    const JAPANESE_MENU = {
+  "m01": {
+    "name": "カリッと香ばしい角切り牛肉とナッツ"
+  },
+  "m02": {
+    "name": "ほぐし鮮魚のとろみスープ（彤福風）"
+  },
+  "m03": {
+    "name": "魚のすり身麺の彩り炒め",
+    "explanation": "魚のすり身を麺状にしたもので、かまぼこを思わせる歯応えです。"
+  },
+  "m04": {
+    "name": "魚の口まわりの香ばし焼き（魚塘公風）",
+    "explanation": "魚の口やあごまわりの、ゼラチン質が多い部位を使います。"
+  },
+  "m05": {
+    "name": "金色の揚げ豆腐 キャビア添え"
+  },
+  "m06": {
+    "name": "カニ爪とカリカリ豆腐の黄金スープ仕立て",
+    "note": "2人前から"
+  },
+  "m07": {
+    "name": "スジアラの巻き蒸し トマト・ピーマン・塩漬け大根のソース",
+    "explanation": "スジアラはハタの仲間の白身魚。塩漬け大根はたくあんのような香りと歯応えです。"
+  },
+  "m08": {
+    "name": "ロブスターと干し貝柱の広東風卵炒め",
+    "explanation": "「桂花炒」は卵をキンモクセイの花のように細かく炒める広東の調理法です。"
+  },
+  "m09": {
+    "name": "もち米を詰めた丸鶏「富貴鶏」",
+    "note": "24時間前までに要予約"
+  },
+  "m10": {
+    "name": "パッションフルーツの砂糖漬け"
+  },
+  "m11": {
+    "name": "文旦の皮のつや煮 柑橘仕立て",
+    "explanation": "大ぶりの柑橘、文旦の厚い皮を使った広東の前菜です。"
+  },
+  "m12": {
+    "name": "豚足のピリ辛仕立て"
+  },
+  "m13": {
+    "name": "カエル脚の唐揚げ カリカリ生姜添え",
+    "explanation": "カエル脚は淡白で、鶏のささみに似た味わいです。"
+  },
+  "m14": {
+    "name": "コリコリクラゲのねぎ油和え"
+  },
+  "m15": {
+    "name": "鯛の五香風味（中華風燻魚）",
+    "explanation": "五香は八角などを使った中国の合わせ香辛料です。"
+  },
+  "m16": {
+    "name": "鮮アワビの青ねぎと新生姜の冷菜"
+  },
+  "m17": {
+    "name": "アミガサタケのエビすり身詰め 椒塩仕立て",
+    "explanation": "アミガサタケはモリーユとも呼ばれ、香りの強い網目模様のきのこです。"
+  },
+  "m18": {
+    "name": "バラ香る広東風醤油鶏（半羽）",
+    "explanation": "バラの香りをつけた中国酒が使われる、醤油味の鶏料理です。"
+  },
+  "m19": {
+    "name": "バラ香る広東風醤油鶏（丸ごと1羽）",
+    "explanation": "バラの香りをつけた中国酒が使われる、醤油味の鶏料理です。"
+  },
+  "m20": {
+    "name": "豚肩ロースのはちみつチャーシュー"
+  },
+  "m21": {
+    "name": "皮をパリッと焼いた広東式ロースト（燒脯仔）"
+  },
+  "m22": {
+    "name": "ガチョウの広東式吊るし焼き（標準サイズ）"
+  },
+  "m23": {
+    "name": "ガチョウの広東式吊るし焼き（半羽）"
+  },
+  "m24": {
+    "name": "広東式ローストの盛り合わせ",
+    "note": "チャーシュー、醤油鶏、子豚のロースト、燒脯仔から2品を選択"
+  },
+  "m25": {
+    "name": "皮がパリッとした子豚の丸焼き（標準サイズ）"
+  },
+  "m26": {
+    "name": "皮がパリッとした子豚の丸焼き（半頭）"
+  },
+  "m27": {
+    "name": "伝統式北京ダック（丸ごと1羽）",
+    "note": "提供まで70分。二品目は鴨そぼろのレタス包み"
+  },
+  "m28": {
+    "name": "エビとホタテの酸辣とろみスープ"
+  },
+  "m29": {
+    "name": "花膠入り濃厚アワビとろみスープ",
+    "explanation": "花膠は魚の浮き袋を乾燥させた食材で、戻すとゼラチン質の弾力が出ます。"
+  },
+  "m30": {
+    "name": "ヤマウズラとイチジク、真珠貝の貝柱の蒸しスープ",
+    "explanation": "ヤマウズラはウズラに似た鳥。真珠貝の貝柱は、ホタテの貝柱に似たうま味があります。"
+  },
+  "m31": {
+    "name": "ココナッツとキヌガサタケ、黄キクラゲ、ユリ根の蒸しスープ",
+    "explanation": "キヌガサタケは網目のひだを持つきのこ。黄キクラゲは、キクラゲに似た弾力のあるきのこです。"
+  },
+  "m32": {
+    "name": "ココナッツと巻き貝、キヌガサタケ、花膠の蒸しスープ",
+    "explanation": "角螺はサザエのような歯応えの巻き貝。花膠は魚の浮き袋を干したもので、戻すとゼラチン質の弾力が出ます。"
+  },
+  "m33": {
+    "name": "冬虫夏草入りの濃厚蒸しスープ「仏跳牆」",
+    "explanation": "仏跳牆は山海の食材をだしでじっくり蒸す福建の料理です。"
+  },
+  "m34": {
+    "name": "ツバメの巣と花膠の濃厚鶏だし仕立て",
+    "explanation": "食用のアナツバメの巣は寒天に似た口当たり。花膠はゼラチン質の干した魚の浮き袋です。"
+  },
+  "m35": {
+    "name": "カニ爪とツバメの巣のとろみ仕立て",
+    "explanation": "食用のアナツバメの巣は、加熱すると寒天に似たやわらかな口当たりになります。"
+  },
+  "m36": {
+    "name": "日本産吉浜干しアワビの青菜添え（28頭）",
+    "explanation": "吉品は岩手県・吉浜の干しアワビ。「28頭」は大きさの規格です。",
+    "note": "時価"
+  },
+  "m37": {
+    "name": "南アフリカ産丸ごとアワビ（6頭）とガチョウの足の煮込み",
+    "explanation": "「6頭」はアワビの大きさの規格。ガチョウの足は、煮込むと豚足のようなとろみのある食感になります。"
+  },
+  "m38": {
+    "name": "遼寧ナマコと文旦の皮の煮込み 干したエビの卵添え",
+    "explanation": "遼参は中国・遼寧方面のナマコ。干したエビの卵が、魚卵のように香りとうま味を加えます。"
+  },
+  "m39": {
+    "name": "花膠とガチョウの足のオイスターソース煮込み",
+    "explanation": "花膠は干した魚の浮き袋。ガチョウの足も、煮込むと豚足のようなゼラチン質の食感になります。"
+  },
+  "m40": {
+    "name": "豪州産の大型黒ナマコの姿醤油煮 干したエビの卵添え",
+    "note": "提供まで50分"
+  },
+  "m41": {
+    "name": "スリナム産の雄魚の花膠 アワビだれ煮（3頭）",
+    "explanation": "丸ごと使う花膠は干した魚の浮き袋で、煮戻すとゼラチン質の弾力が出ます。「3頭」は大きさの規格です。",
+    "note": "時価。48時間前までに要予約"
+  },
+  "m42": {
+    "name": "活魚各種（サラサハタ／スジアラ／紅瓜子斑／三刀魚／海紅斑）",
+    "explanation": "紅瓜子斑と海紅斑はハタ類、三刀魚は香港で食べられる白身魚です。",
+    "note": "時価。清蒸し、広東伝統の煮込み、香ばし焼き、四川風辛煮から選択"
+  },
+  "m43": {
+    "name": "活魚介各種（豪州産ロブスター／青いイセエビ類／豪州産大型ガニ／海エビ／シャコ）",
+    "note": "時価。上湯煮、ねぎ生姜煮、にんにく蒸し、豆豉とピーマン炒め、椒塩焼きから選択"
+  },
+  "m44": {
+    "name": "バイ貝の仲間（花螺）の辛味ソース煮"
+  },
+  "m45": {
+    "name": "アサリの花彫酒風味 鶏だし煮",
+    "explanation": "花彫酒は香りのよい紹興酒です。"
+  },
+  "m46": {
+    "name": "鮮アワビの豆豉とピーマンのソース煮",
+    "explanation": "豆豉（トウチ）は大豆を発酵させた中国の調味料です。"
+  },
+  "m47": {
+    "name": "ミニジオダック貝の塩だし煮",
+    "explanation": "ミル貝のように、コリコリした水管を食べる二枚貝です。"
+  },
+  "m48": {
+    "name": "桜エビとカニ肉、春雨の土鍋煮"
+  },
+  "m49": {
+    "name": "大エビの強火炒め（大千風）",
+    "explanation": "大千風は、香味野菜や辛味をきかせる中華の炒め方です。"
+  },
+  "m50": {
+    "name": "カリッと揚げた大エビの甘酢あん"
+  },
+  "m51": {
+    "name": "大エビとカニ肉のミルク炒め 金華ハムと中国オリーブの種添え",
+    "explanation": "金華ハムは中国の熟成ハム。中国オリーブの種の中身は、松の実に似た食感です。"
+  },
+  "m52": {
+    "name": "魚介「螻子」の煮込み 茶坑産15年熟成陳皮・塩レモン・タケノコの姫皮入り",
+    "explanation": "陳皮は熟成させたミカンの皮。タケノコの姫皮は穂先を包むやわらかい皮です。「螻子」は原文の食材名です。"
+  },
+  "m53": {
+    "name": "スジアラと陳村米麺のにんにく蒸し",
+    "explanation": "スジアラはハタの仲間。陳村米麺は、きしめんのように平たい幅広の米麺です。"
+  },
+  "m54": {
+    "name": "ロブスターの中国オリーブと豆豉炒め",
+    "explanation": "中国オリーブの風味と、発酵大豆の調味料・豆豉のうま味を合わせた料理です。"
+  },
+  "m55": {
+    "name": "内子入りの丸ガニと広東式干し肉のもち米炊き込み",
+    "explanation": "臘味は中国式ソーセージなどの塩漬け・乾燥肉で、炊き込むとおこわにうま味が移ります。"
+  },
+  "m56": {
+    "name": "黒豚とナスの土鍋煮 梅の辛味ソース"
+  },
+  "m57": {
+    "name": "黒豚と落花生の芽の甜麺醤炒め",
+    "explanation": "落花生の芽は太めのもやしのような歯応えがあります。"
+  },
+  "m58": {
+    "name": "牛肩肉と菜心のオイスターソース炒め",
+    "explanation": "菜心（サイシン）は菜の花に似た中国の青菜で、やわらかい茎を使います。"
+  },
+  "m59": {
+    "name": "表面をカリッと仕上げた和牛ほほ肉の黒酢風味"
+  },
+  "m60": {
+    "name": "豪州産和牛の角切りとねぎの黒こしょう炒め"
+  },
+  "m61": {
+    "name": "仔鳩の皮パリ焼き",
+    "explanation": "仔鳩は、鴨肉を思わせるうま味のある赤身肉です。"
+  },
+  "m62": {
+    "name": "若鶏の皮パリ揚げ（半羽）"
+  },
+  "m63": {
+    "name": "鴨とタロイモの香ばし揚げ 東甲産24年熟成陳皮風味",
+    "explanation": "タロイモは里芋の仲間。陳皮は熟成させたミカンの皮です。"
+  },
+  "m64": {
+    "name": "八種の具材と丸鴨の煮込み「八珍鴨」",
+    "note": "6人前。3日前までに要予約"
+  },
+  "m65": {
+    "name": "パイナップルと植物性スペアリブの甘酢あん",
+    "explanation": "植物性の食材でスペアリブ風に仕上げた料理です。"
+  },
+  "m66": {
+    "name": "若摘みほうれん草とキヌア、舞茸の黄金スープ煮"
+  },
+  "m67": {
+    "name": "マコモタケと干し貝柱、干しエビの煮込み",
+    "explanation": "マコモタケは、やわらかいタケノコに似た歯応えの野菜です。"
+  },
+  "m68": {
+    "name": "キヌガサタケと広東風精進豆腐の土鍋煮",
+    "explanation": "キヌガサタケは白い網目のひだを持つきのこです。"
+  },
+  "m69": {
+    "name": "赤いキクラゲ風きのこ・生クルミ・ユリ根の炒め",
+    "explanation": "赤膠耳はキクラゲのような食感のきのこです。"
+  },
+  "m70": {
+    "name": "鶴藪産の青菜と黄キクラゲ、塩性土壌育ちのトマトの煮込み",
+    "explanation": "鶴藪（ホクタウ）は香港の産地。ここの白菜はチンゲン菜に近い葉野菜です。"
+  },
+  "m71": {
+    "name": "食用ヘチマと魚の浮き袋の干し貝柱入り鶏だし煮",
+    "explanation": "勝瓜は沖縄のナーベーラーに近い食用ヘチマ。魚の浮き袋は煮るとゼラチン質の弾力が出ます。"
+  },
+  "m72": {
+    "name": "アサリと水東産カラシナの若葉の鮮魚だし煮",
+    "explanation": "カラシナの若葉は小松菜に似た葉物で、ほのかな辛味があります。"
+  },
+  "m73": {
+    "name": "手作り魚すり身団子のスープ米麺",
+    "explanation": "魚腐ははんぺんのようにふんわりした、魚のすり身の揚げ物です。"
+  },
+  "m74": {
+    "name": "やわらか鶏肉と濃厚鶏だしの稲庭うどん"
+  },
+  "m75": {
+    "name": "タロイモ・カボチャ・スイートコーンのワイルドライス炒飯",
+    "explanation": "ワイルドライスはマコモの仲間の実で、玄米に似た歯応えです。"
+  },
+  "m76": {
+    "name": "XO醤と牛肉の陳村米麺炒め",
+    "explanation": "陳村米麺は、きしめんのように平たい幅広の米麺です。"
+  },
+  "m77": {
+    "name": "花膠とねぎ生姜のポルチーニ和え麺",
+    "explanation": "花膠は干した魚の浮き袋で、煮戻すとゼラチン質の弾力が出ます。"
+  },
+  "m78": {
+    "name": "桜エビ・熟成塩漬け大根・カニ肉の焼きご飯",
+    "explanation": "老菜甫は長期熟成した大根の塩漬けで、たくあんに似た風味です。"
+  },
+  "m79": {
+    "name": "西甲産10年熟成陳皮のハスの葉包みご飯",
+    "explanation": "陳皮は熟成させたミカンの皮で、ご飯に柑橘の香りを添えます。",
+    "note": "提供まで20分"
+  },
+  "d01": {
+    "name": "タロイモと黒糖のもち米菓子",
+    "explanation": "タロイモは里芋の仲間で、粘りとほのかな甘みがあります。"
+  },
+  "d02": {
+    "name": "ミルクカスタードのカリッと揚げ",
+    "explanation": "固めたミルクを衣で包んで揚げた広東のデザートです。"
+  },
+  "d03": {
+    "name": "なめらか黒ごまロール"
+  },
+  "d04": {
+    "name": "昔ながらの米粉と白砂糖の蒸し菓子（白糖糕）",
+    "explanation": "軽く発酵させた米粉の蒸し菓子で、気泡のある米粉蒸しパンのような食感です。"
+  },
+  "d05": {
+    "name": "白トリュフ風味の香港式揚げドーナツ（沙翁）",
+    "explanation": "沙翁は、シュー生地のように軽い口当たりの香港の揚げ菓子です。",
+    "note": "提供まで20分"
+  },
+  "d06": {
+    "name": "デザート盛り合わせ"
+  },
+  "d07": {
+    "name": "ツバメの巣のココナッツと氷砂糖仕立て",
+    "explanation": "食用のアナツバメの巣は、加熱すると寒天に似たやわらかな口当たりになります。"
+  },
+  "d08": {
+    "name": "卵白とミルクの蒸しプリン",
+    "note": "提供まで20分"
+  },
+  "d09": {
+    "name": "マンゴーと文旦のココナッツミルクデザート（楊枝甘露）",
+    "explanation": "サゴパールという、小粒タピオカに似たもちもちの粒が入る香港の定番です。"
+  },
+  "d10": {
+    "name": "ツバメの巣入り冷製マンゴープリン",
+    "explanation": "食用のアナツバメの巣は、加熱すると寒天に似たやわらかな口当たりになります。"
+  },
+  "d11": {
+    "name": "15年熟成陳皮の小豆しるこ",
+    "explanation": "陳皮は熟成させたミカンの皮で、小豆に柑橘の香りを添えます。"
+  },
+  "d12": {
+    "name": "タロイモ団子とココナッツミルクのゼリー",
+    "explanation": "タロイモ団子は白玉に似たもちもちの食感です。"
+  }
+};
+    const MENU_ITEMS = [
+      // 主廚推介
+      { id: 'm01', cat: '主廚推介', name: '果仁酥香牛肉粒', unit: '份', price: 270, note: '' },
+      { id: 'm02', cat: '主廚推介', name: '彤福生拆鮮魚羹', unit: '每位', price: 290, note: '' },
+      { id: 'm03', cat: '主廚推介', name: '五彩炒魚麵', unit: '份', price: 330, note: '' },
+      { id: 'm04', cat: '主廚推介', name: '魚塘公煎焗魚嘴', unit: '份', price: 330, note: '' },
+      { id: 'm05', cat: '主廚推介', name: '魚子醬金磚豆腐', unit: '六件', price: 380, note: '' },
+      { id: 'm06', cat: '主廚推介', name: '金湯蟹鉗酥豆腐', unit: '每位', price: 560, note: '兩位起' },
+      { id: 'm07', cat: '主廚推介', name: '西紅柿青椒菜甫醬蒸星斑卷', unit: '份', price: 820, note: '' },
+      { id: 'm08', cat: '主廚推介', name: '瑤柱桂花炒龍蝦', unit: '份', price: 1080, note: '' },
+      { id: 'm09', cat: '主廚推介', name: '有米富貴雞', unit: '全隻', price: 1580, note: '提前24小時預訂' },
+      // 前菜
+      { id: 'm10', cat: '前菜', name: '糖漬百香果', unit: '份', price: 160, note: '' },
+      { id: 'm11', cat: '前菜', name: '柚香水晶柚皮', unit: '份', price: 170, note: '' },
+      { id: 'm12', cat: '前菜', name: '香辣豬仔腳', unit: '份', price: 200, note: '' },
+      { id: 'm13', cat: '前菜', name: '脆薑酥炸田雞腿', unit: '份', price: 210, note: '' },
+      { id: 'm14', cat: '前菜', name: '蔥油海蜇鬚', unit: '份', price: 240, note: '' },
+      { id: 'm15', cat: '前菜', name: '五香燻鯛魚', unit: '份', price: 240, note: '' },
+      { id: 'm16', cat: '前菜', name: '香蔥子薑涼拌鮮鮑魚', unit: '份', price: 280, note: '' },
+      { id: 'm17', cat: '前菜', name: '百花椒鹽羊肚菌', unit: '份', price: 280, note: '' },
+      // 明爐燒烤
+      { id: 'm18', cat: '明爐燒烤', name: '玫瑰豉油雞（半隻）', unit: '半隻', price: 300, note: '' },
+      { id: 'm19', cat: '明爐燒烤', name: '玫瑰豉油雞（全隻）', unit: '全隻', price: 600, note: '' },
+      { id: 'm20', cat: '明爐燒烤', name: '蜜汁鮮梅頭叉燒', unit: '例', price: 340, note: '' },
+      { id: 'm21', cat: '明爐燒烤', name: '脆皮燒脯仔', unit: '例', price: 360, note: '' },
+      { id: 'm22', cat: '明爐燒烤', name: '明爐吊燒琵琶鵝（例）', unit: '例', price: 350, note: '' },
+      { id: 'm23', cat: '明爐燒烤', name: '明爐吊燒琵琶鵝（半隻）', unit: '半隻', price: 580, note: '' },
+      { id: 'm24', cat: '明爐燒烤', name: '明爐燒味拼盤', unit: '份', price: 380, note: '叉燒、豉油雞、乳豬、燒脯仔任選兩款' },
+      { id: 'm25', cat: '明爐燒烤', name: '化皮乳豬件（例）', unit: '例', price: 380, note: '' },
+      { id: 'm26', cat: '明爐燒烤', name: '化皮乳豬件（半隻）', unit: '半隻', price: 1180, note: '' },
+      { id: 'm27', cat: '明爐燒烤', name: '傳統北京烤填鴨', unit: '全隻', price: 1280, note: '需時70分鐘；二食為生菜片鴨鬆' },
+      // 湯
+      { id: 'm28', cat: '湯', name: '鮮蝦帶子酸辣羹', unit: '每位', price: 280, note: '' },
+      { id: 'm29', cat: '湯', name: '鮑魚濃湯花膠羹', unit: '每位', price: 320, note: '' },
+      { id: 'm30', cat: '湯', name: '無花果珍珠肉燉鷓鴣', unit: '每位', price: 320, note: '' },
+      { id: 'm31', cat: '湯', name: '椰皇竹笙鮮黃耳燉百合', unit: '每位', price: 380, note: '' },
+      { id: 'm32', cat: '湯', name: '椰皇鮮角螺竹笙燉花膠', unit: '每位', price: 880, note: '' },
+      { id: 'm33', cat: '湯', name: '冬蟲草高湯佛跳牆', unit: '每位', price: 1480, note: '' },
+      // 燕窩
+      { id: 'm34', cat: '燕窩', name: '濃雞湯花膠燴官燕', unit: '每位', price: 980, note: '' },
+      { id: 'm35', cat: '燕窩', name: '鮮蟹鉗燴官燕', unit: '每位', price: 1280, note: '' },
+      // 鮑魚及海味
+      { id: 'm36', cat: '鮑魚及海味', name: '翡翠日本吉品鮑魚（二十八頭）', unit: '每位', price: null, note: '時價' },
+      { id: 'm37', cat: '鮑魚及海味', name: '原隻六頭南非鮮鮑魚扣鵝掌', unit: '每位', price: 780, note: '' },
+      { id: 'm38', cat: '鮑魚及海味', name: '蝦籽柚皮扣遼參', unit: '每位', price: 580, note: '' },
+      { id: 'm39', cat: '鮑魚及海味', name: '蠔皇花膠扣鵝掌', unit: '每位', price: 1280, note: '' },
+      { id: 'm40', cat: '鮑魚及海味', name: '紅燒蝦子原條澳洲大烏參', unit: '原條', price: 3280, note: '需時50分鐘' },
+      { id: 'm41', cat: '鮑魚及海味', name: '鮑汁原件蘇里南花膠公（三頭）', unit: '原件', price: null, note: '時價；提前48小時預訂' },
+      // 游水海鮮
+      { id: 'm42', cat: '游水海鮮', name: '老鼠斑／東星斑／紅瓜子斑／三刀／海紅斑', unit: '按報價', price: null, note: '時價；清蒸、古法炆、香煎或水煮' },
+      { id: 'm43', cat: '游水海鮮', name: '澳洲龍蝦／青龍蝦／澳洲大肉蟹／海蝦／瀨尿蝦', unit: '按報價', price: null, note: '時價；上湯焗、薑蔥焗、蒜蓉蒸、豉椒炒或椒鹽焗' },
+      { id: 'm44', cat: '游水海鮮', name: '香辣醬煮鮮花螺', unit: '每位', price: 230, note: '' },
+      { id: 'm45', cat: '游水海鮮', name: '花雕雞湯煮花甲', unit: '每位', price: 250, note: '' },
+      { id: 'm46', cat: '游水海鮮', name: '豉椒汁煮鮮鮑魚', unit: '每位', price: 270, note: '' },
+      { id: 'm47', cat: '游水海鮮', name: '油鹽水浸迷你象拔蚌', unit: '每位', price: 270, note: '' },
+      // 海鮮
+      { id: 'm48', cat: '海鮮', name: '櫻花蝦蟹肉粉絲煲', unit: '份', price: 400, note: '' },
+      { id: 'm49', cat: '海鮮', name: '大千爆蝦球', unit: '份', price: 430, note: '' },
+      { id: 'm50', cat: '海鮮', name: '咕嚕脆蝦球', unit: '份', price: 430, note: '' },
+      { id: 'm51', cat: '海鮮', name: '金腿欖仁蟹肉鮮奶炒富貴蝦球', unit: '份', price: 520, note: '' },
+      { id: 'm52', cat: '海鮮', name: '十五年茶坑陳皮鹹檸檬筍衣煮螻子', unit: '份', price: 580, note: '' },
+      { id: 'm53', cat: '海鮮', name: '蒜蓉陳村粉蒸星斑球', unit: '份', price: 780, note: '' },
+      { id: 'm54', cat: '海鮮', name: '欖豉炒龍蝦球', unit: '份', price: 980, note: '' },
+      { id: 'm55', cat: '海鮮', name: '原隻膏蟹燜臘味糯米飯', unit: '份', price: 980, note: '' },
+      // 肉類
+      { id: 'm56', cat: '肉類', name: '梅辣醬黑豚肉茄子煲', unit: '份', price: 360, note: '' },
+      { id: 'm57', cat: '肉類', name: '甜麵醬黑豚肉炒花生芽', unit: '份', price: 360, note: '' },
+      { id: 'm58', cat: '肉類', name: '蠔皇菜遠炒牛肩肉', unit: '份', price: 380, note: '' },
+      { id: 'm59', cat: '肉類', name: '黑醋脆皮和牛臉頰肉', unit: '份', price: 480, note: '' },
+      { id: 'm60', cat: '肉類', name: '黑椒蔥爆澳洲和牛粒', unit: '份', price: 780, note: '' },
+      // 家禽
+      { id: 'm61', cat: '家禽', name: '脆皮妙齡乳鴿', unit: '每隻', price: 160, note: '' },
+      { id: 'm62', cat: '家禽', name: '當紅脆皮炸子雞', unit: '半隻', price: 360, note: '' },
+      { id: 'm63', cat: '家禽', name: '二十四年東甲陳皮芋蓉香酥鴨', unit: '例', price: 380, note: '' },
+      { id: 'm64', cat: '家禽', name: '八珍扒大鴨', unit: '全隻', price: 4880, note: '6位用；提前3天預訂' },
+      // 豆腐及蔬菜
+      { id: 'm65', cat: '豆腐及蔬菜', name: '鳳梨咕嚕素排骨', unit: '份', price: 270, note: '' },
+      { id: 'm66', cat: '豆腐及蔬菜', name: '金湯藜麥舞茸菇燴菠菜苗', unit: '份', price: 270, note: '' },
+      { id: 'm67', cat: '豆腐及蔬菜', name: '瑤柱蝦乾煮茭白', unit: '份', price: 280, note: '' },
+      { id: 'm68', cat: '豆腐及蔬菜', name: '竹笙羅漢豆腐煲', unit: '份', price: 280, note: '' },
+      { id: 'm69', cat: '豆腐及蔬菜', name: '赤膠耳鮮桃仁炒鮮百合', unit: '份', price: 280, note: '' },
+      { id: 'm70', cat: '豆腐及蔬菜', name: '鹼地柿鮮黃耳煮鶴藪白菜', unit: '份', price: 360, note: '' },
+      { id: 'm71', cat: '豆腐及蔬菜', name: '瑤柱雞湯魚鰾煮勝瓜', unit: '份', price: 380, note: '' },
+      { id: 'm72', cat: '豆腐及蔬菜', name: '鮮魚湯花甲煮水東芥菜苗', unit: '份', price: 480, note: '' },
+      // 粉麵飯
+      { id: 'm73', cat: '粉麵飯', name: '手打魚腐湯米線', unit: '每位', price: 180, note: '' },
+      { id: 'm74', cat: '粉麵飯', name: '嫩雞濃湯煨稻庭烏冬', unit: '每位', price: 210, note: '' },
+      { id: 'm75', cat: '粉麵飯', name: '香芋南瓜甘粟炒野米飯', unit: '份', price: 320, note: '' },
+      { id: 'm76', cat: '粉麵飯', name: 'XO醬鮮牛肉炒陳村粉', unit: '份', price: 360, note: '' },
+      { id: 'm77', cat: '粉麵飯', name: '薑蔥花膠條撈牛肝菌麵', unit: '份', price: 380, note: '' },
+      { id: 'm78', cat: '粉麵飯', name: '櫻花蝦老菜甫鮮蟹肉焗飯', unit: '份', price: 520, note: '' },
+      { id: 'm79', cat: '粉麵飯', name: '西甲十年陳皮飄香荷葉飯', unit: '每位', price: 180, note: '需時20分鐘' },
+      // 甜品 (isDessert: true -> Buffer pool, excluded from main cap)
+      { id: 'd01', cat: '甜品', name: '黑糖香芋糯米', unit: '份', price: 98, note: '', isDessert: true },
+      { id: 'd02', cat: '甜品', name: '脆皮炸鮮奶', unit: '份', price: 98, note: '', isDessert: true },
+      { id: 'd03', cat: '甜品', name: '香滑芝麻卷', unit: '份', price: 98, note: '', isDessert: true },
+      { id: 'd04', cat: '甜品', name: '懷舊白糖糕', unit: '份', price: 98, note: '', isDessert: true },
+      { id: 'd05', cat: '甜品', name: '白松露沙翁球', unit: '份', price: 138, note: '需時20分鐘', isDessert: true },
+      { id: 'd06', cat: '甜品', name: '甜品拼盤', unit: '份', price: 320, note: '', isDessert: true },
+      { id: 'd07', cat: '甜品', name: '椰皇冰花燉官燕', unit: '每位', price: 880, note: '', isDessert: true },
+      { id: 'd08', cat: '甜品', name: '蛋白燉鮮奶', unit: '每位', price: 98, note: '需時20分鐘', isDessert: true },
+      { id: 'd09', cat: '甜品', name: '楊枝甘露', unit: '每位', price: 98, note: '', isDessert: true },
+      { id: 'd10', cat: '甜品', name: '燕窩香芒凍布甸', unit: '每位', price: 130, note: '', isDessert: true },
+      { id: 'd11', cat: '甜品', name: '十五年陳皮紅豆沙', unit: '每位', price: 160, note: '', isDessert: true },
+      { id: 'd12', cat: '甜品', name: '芋圓椰皇鮮奶凍', unit: '每位', price: 168, note: '', isDessert: true }
+    ];
+
+    const DRINK_PRESETS = [
+      { name: '紅／白葡萄酒', unit: '瓶', price: 880 },
+      { name: '香檳／氣泡酒', unit: '瓶', price: 1200 },
+      { name: '精釀／生啤', unit: '杯', price: 110 },
+      { name: '無酒精特調／果汁／汽水', unit: '杯', price: 90 },
+      { name: '自帶酒水開瓶費', unit: '瓶', price: 500 },
+      { name: '酒水預估打包預算', unit: '項', price: 1000 }
+    ];
+
+    const DISH_CATEGORIES = [...new Set(MENU_ITEMS.map(item => item.cat))];
+    const CATEGORIES = ['全部', ...DISH_CATEGORIES.filter(cat => cat !== '甜品'), '酒水', '甜品'];
+    const MENU_MAP = Object.fromEntries(MENU_ITEMS.map(item => [item.id, item]));
+    const STORAGE_KEY_PLANS = 'legacy_house_saved_plans_v1';
+    const STORAGE_KEY_DRAFT = 'legacy_house_current_draft_v1';
+
+    let state = {
+      activeTab: 'menu',
+      activeCat: '全部',
+      search: '',
+      onlySelected: false,
+      lang: 'zh',
+      config: { guests: 10, budgetPerPerson: 1300, teaPerPerson: 50, serviceRate: 11 },
+      draft: {
+        id: null,
+        author: '',
+        notes: '',
+        quantities: {},     // { itemId: number }
+        customPrices: {},   // { itemId: number } for 時價 items
+        drinks: []          // [{ id, name, unit, price, qty }]
+      },
+      savedPlans: [],
+      summaryExcludedIds: {} // { planId: true }
+    };
+
+    // Helpers
+    const $ = id => document.getElementById(id);
+    const roundMoney = n => Math.round((n + Number.EPSILON) * 100) / 100;
+    const formatAmount = new Intl.NumberFormat('en-HK', {
+      minimumFractionDigits: 2, maximumFractionDigits: 2, trailingZeroDisplay: 'stripIfInteger'
+    });
+    const fmt = n => 'HK$' + formatAmount.format(roundMoney(n));
+    const fmtShort = n => '$' + formatAmount.format(roundMoney(n));
+    const tr = (key, ...values) => {
+      const original = String(key ?? '');
+      const translation = state.lang === 'ja' ? JAPANESE_UI[original] : undefined;
+      const message = typeof translation === 'string' ? translation : original;
+      return message.replace(/\{(\d+)\}/g, (token, index) => values[index] ?? token);
+    };
+    const dishName = item => state.lang === 'ja' ? JAPANESE_MENU[item.id].name : item.name;
+    const dishUnit = item => state.lang === 'ja' && item.id === 'm26' ? '半頭' : tr(item.unit);
+    const dishNote = item => state.lang === 'ja' ? (JAPANESE_MENU[item.id].note || '') : item.note;
+    const dishExplanation = item => state.lang === 'ja' ? (JAPANESE_MENU[item.id].explanation || '') : '';
+    const drinkName = drink => DRINK_PRESETS.some(preset => preset.name === drink.name) ? tr(drink.name) : drink.name;
+    const uiLocale = () => state.lang === 'ja' ? 'ja' : 'zh-Hant';
+    const budgetBalance = amount => amount < 0 ? tr('超支 {0}', fmt(-amount)) : tr('剩餘 {0}', fmt(amount));
+    const quoteWarning = count => tr('{0} 項時價待報，暫未計入', count);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    const uid = () => 'p_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+
+    function loadStorage() {
+      try {
+        const plans = JSON.parse(localStorage.getItem(STORAGE_KEY_PLANS) || '[]');
+        if (Array.isArray(plans)) state.savedPlans = plans;
+      } catch {}
+      try {
+        const savedDraft = JSON.parse(localStorage.getItem(STORAGE_KEY_DRAFT) || 'null');
+        if (savedDraft) {
+          if (savedDraft.config) state.config = { ...state.config, ...savedDraft.config };
+          if (savedDraft.draft) state.draft = { ...state.draft, ...savedDraft.draft };
+        }
+      } catch {}
+    }
+
+    function persistDraft() {
+      try {
+        localStorage.setItem(STORAGE_KEY_DRAFT, JSON.stringify({ config: state.config, draft: state.draft }));
+      } catch {}
+    }
+
+    function persistPlans() {
+      try {
+        localStorage.setItem(STORAGE_KEY_PLANS, JSON.stringify(state.savedPlans));
+      } catch {}
+    }
+
+    function getItemPrice(item, customPrices = state.draft.customPrices) {
+      if (item.price !== null) return item.price;
+      const custom = Number(customPrices[item.id]);
+      return custom > 0 ? custom : null;
+    }
+
+    function calcTotals(draft = state.draft, cfg = state.config) {
+      const guests = Math.max(1, Number(cfg.guests) || 1);
+      const capPP = Math.max(0, Number(cfg.budgetPerPerson) || 0);
+      const capTotal = guests * capPP;
+      const teaPP = Math.max(0, Number(cfg.teaPerPerson) || 0);
+      const teaTotal = guests * teaPP;
+      const rate = Math.max(0, Number(cfg.serviceRate) || 0) / 100;
+
+      let foodRaw = 0;
+      let dessertRaw = 0;
+      let tbdCount = 0;
+      let mainItemCount = 0;
+      let dessertItemCount = 0;
+
+      for (const [id, qty] of Object.entries(draft.quantities || {})) {
+        const q = Number(qty) || 0;
+        if (q <= 0) continue;
+        const item = MENU_MAP[id];
+        if (!item) continue;
+        const price = getItemPrice(item, draft.customPrices || {});
+        if (item.isDessert) {
+          dessertItemCount += 1;
+          if (price !== null) dessertRaw += price * q;
+          else tbdCount += 1;
+        } else {
+          mainItemCount += 1;
+          if (price !== null) foodRaw += price * q;
+          else tbdCount += 1;
+        }
+      }
+
+      let drinksRaw = 0;
+      let drinkCount = 0;
+      for (const d of (draft.drinks || [])) {
+        const q = Number(d.qty) || 0;
+        const p = Number(d.price) || 0;
+        if (q > 0) {
+          drinksRaw += p * q;
+          drinkCount += 1;
+        }
+      }
+
+      const mainSubtotal = foodRaw + drinksRaw + teaTotal;
+      const mainFee = mainSubtotal * rate;
+      const mainTotal = mainSubtotal + mainFee;
+      const mainPP = mainTotal / guests;
+      const remaining = roundMoney(capTotal - mainTotal);
+      const preTaxRoom = remaining / (1 + rate);
+
+      const dessertFee = dessertRaw * rate;
+      const dessertTotal = dessertRaw + dessertFee;
+      const dessertPP = dessertTotal / guests;
+
+      const grandTotal = mainTotal + dessertTotal;
+      const grandPP = grandTotal / guests;
+      const grandRemaining = roundMoney(capTotal - grandTotal);
+
+      return {
+        guests, capPP, capTotal, teaPP, teaTotal, rate,
+        foodRaw, drinksRaw, mainSubtotal, mainFee, mainTotal, mainPP, remaining, preTaxRoom,
+        dessertRaw, dessertFee, dessertTotal, dessertPP,
+        grandTotal, grandPP, grandRemaining, tbdCount, mainItemCount, dessertItemCount, drinkCount,
+        totalSelectedTypes: mainItemCount + dessertItemCount + drinkCount
+      };
+    }
+
+    function syncConfigInputs() {
+      $('cfg-guests').value = state.config.guests;
+      $('cfg-budget-pp').value = state.config.budgetPerPerson;
+      $('cfg-tea-pp').value = state.config.teaPerPerson;
+      $('cfg-service-rate').value = state.config.serviceRate;
+    }
+
+    function renderKPIs() {
+      const t = calcTotals();
+      $('cfg-tea-total-hint').textContent = '=' + fmtShort(t.teaTotal);
+      $('kpi-main-total').textContent = fmt(t.mainTotal);
+      $('kpi-cap-total').textContent = fmt(t.capTotal);
+      $('kpi-main-pp').textContent = fmt(t.mainPP);
+      $('kpi-cap-pp').textContent = fmt(t.capPP);
+
+      const pct = t.capTotal > 0 ? (t.mainTotal / t.capTotal) * 100 : (t.mainTotal > 0 ? 100 : 0);
+      const bar = $('budget-progress');
+      bar.style.width = Math.min(100, pct).toFixed(1) + '%';
+
+      const tone = t.remaining < 0 ? 'error' : pct >= 85 ? 'warning' : 'success';
+      bar.style.backgroundColor = `var(--${tone})`;
+      const pill = $('budget-status-pill');
+      pill.textContent = t.remaining < 0 ? tr('超支') : pct >= 85 ? tr('接近上限') : tr('預算內');
+      pill.style.backgroundColor = `color-mix(in srgb, var(--${tone}) 15%, transparent)`;
+      pill.style.color = `var(--${tone})`;
+      $('kpi-remaining-box').textContent = budgetBalance(t.remaining);
+      $('kpi-remaining-box').style.color = `var(--${tone})`;
+      $('bk-pretax-room').textContent = t.remaining < 0
+        ? tr('需減少菜單標價約 {0}', fmt(-t.preTaxRoom))
+        : tr('仍可加點約 {0}（未計服務費）', fmt(t.preTaxRoom));
+
+      $('bk-food').textContent = fmtShort(t.foodRaw);
+      $('bk-drinks').textContent = fmtShort(t.drinksRaw);
+      $('bk-tea').textContent = fmtShort(t.teaTotal);
+      $('bk-main-fee').textContent = fmtShort(t.mainFee);
+
+      const tbdEl = $('bk-tbd-badge');
+      tbdEl.classList.toggle('hidden', !t.tbdCount);
+      tbdEl.textContent = t.tbdCount ? quoteWarning(t.tbdCount) : '';
+
+      $('kpi-dessert-total').textContent = fmt(t.dessertTotal);
+      $('kpi-dessert-pp').textContent = fmt(t.dessertPP);
+      $('bk-dessert-detail').textContent = `${fmtShort(t.dessertRaw)} + ${fmtShort(t.dessertFee)}`;
+      const grandValue = $('kpi-grand-total');
+      grandValue.textContent = fmt(t.grandTotal);
+      grandValue.style.setProperty('--total-length', grandValue.textContent.length);
+      $('kpi-grand-pp').textContent = fmt(t.grandPP);
+      $('kpi-grand-remaining').textContent = budgetBalance(t.grandRemaining);
+      $('kpi-grand-remaining').dataset.over = String(t.grandRemaining < 0);
+
+      $('mob-total').textContent = fmt(t.grandTotal);
+      $('mob-sub').textContent = budgetBalance(t.grandRemaining);
+      $('mob-sub').dataset.over = String(t.grandRemaining < 0);
+      const liveNote = $('live-estimate-note');
+      liveNote.classList.toggle('hidden', !t.tbdCount);
+      liveNote.textContent = t.tbdCount ? quoteWarning(t.tbdCount) : '';
+
+      // Saved badge
+      $('saved-count-badge').textContent = state.savedPlans.length;
+
+      // Active rate preset highlight
+      document.querySelectorAll('.rate-preset').forEach(btn => {
+        const active = Number(btn.dataset.rate) === Number(state.config.serviceRate);
+        btn.style.backgroundColor = active ? 'var(--primary)' : 'transparent';
+        btn.style.color = active ? 'var(--primary-foreground)' : 'inherit';
+      });
+    }
+
+    function renderCategoryStrip() {
+      const catCounts = {};
+      for (const item of MENU_ITEMS) {
+        if ((state.draft.quantities[item.id] || 0) > 0) {
+          catCounts[item.cat] = (catCounts[item.cat] || 0) + 1;
+        }
+      }
+      const drinkSel = (state.draft.drinks || []).filter(d => (Number(d.qty) || 0) > 0).length;
+      catCounts['酒水'] = drinkSel;
+      catCounts['全部'] = Object.values(catCounts).reduce((sum, count) => sum + count, 0);
+
+      $('category-strip').innerHTML = CATEGORIES.map(cat => {
+        const active = state.activeCat === cat;
+        const count = catCounts[cat] || 0;
+        return `<button type="button" data-cat="${esc(cat)}" aria-pressed="${active}" class="cat-btn px-3 py-1.5 rounded-lg border transition font-medium">
+          ${esc(tr(cat))}${count ? `<span class="category-count">${count}</span>` : ''}
+        </button>`;
+      }).join('');
+
+      $('category-select').innerHTML = CATEGORIES.map(cat => {
+        const count = catCounts[cat] || 0;
+        return `<option value="${esc(cat)}">${esc(tr(cat))}${count ? ` (${count})` : ''}</option>`;
+      }).join('');
+      $('category-select').value = state.activeCat;
+    }
+
+    function selectCategory(category) {
+      state.activeCat = category;
+      renderCategoryStrip();
+      renderMenuList();
+    }
+
+    function renderDrinksSection() {
+      const drinks = state.draft.drinks || [];
+      const rows = drinks.length === 0
+        ? `<div class="text-xs text-[var(--muted-foreground)] py-3 text-center">${esc(tr("尚未新增酒水項目。酒水金額與服務費會計入正餐預算。"))}</div>`
+        : drinks.map(d => {
+            const sub = (Number(d.price) || 0) * (Number(d.qty) || 0);
+            return `<div class="drink-row flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 py-2.5 border-t border-[var(--border)]">
+              <div class="min-w-0 flex-1">
+                <div class="font-medium text-sm">${esc(drinkName(d))}</div>
+                <div class="flex items-center gap-1.5 mt-1 text-xs text-[var(--muted-foreground)]">
+                  <span>${esc(tr("單價 HK$"))}</span>
+                  <input type="number" min="0" step="10" data-drink-price="${esc(d.id)}" value="${esc(d.price)}" class="w-20 px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] tabular-nums" />
+                  <span>/ ${esc(d.unit ? tr(d.unit) : tr('項'))}</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <div class="flex items-center rounded-lg border border-[var(--border)] bg-[var(--background)]">
+                  <button type="button" data-drink-step="${esc(d.id)}" data-delta="-1" class="px-2.5 py-1 text-sm hover:bg-[var(--secondary)] rounded-l-lg">−</button>
+                  <span class="w-7 text-center text-sm font-medium tabular-nums">${Number(d.qty) || 0}</span>
+                  <button type="button" data-drink-step="${esc(d.id)}" data-delta="1" class="px-2.5 py-1 text-sm hover:bg-[var(--secondary)] rounded-r-lg">+</button>
+                </div>
+                <div class="drink-subtotal w-20 text-right text-sm font-semibold tabular-nums">${fmtShort(sub)}</div>
+                <button type="button" data-drink-del="${esc(d.id)}" class="text-xs px-1.5 py-1 text-[var(--muted-foreground)] hover:text-[var(--error)]" title="${esc(tr("刪除"))}">✕</button>
+              </div>
+            </div>`;
+          }).join('');
+
+      return `
+        <div class="drink-group bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <h3 class="font-semibold text-sm">${esc(tr("🍷 酒水與飲品"))}</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--primary)]/15 text-[var(--primary)] font-medium">${esc(tr("計入預算上限"))}</span>
+            </div>
+            <span class="text-xs text-[var(--muted-foreground)]">${esc(tr("點快速模板或自訂酒水單價"))}</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            ${DRINK_PRESETS.map((p, idx) => `<button type="button" data-drink-preset="${idx}" class="px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] transition">+ ${esc(drinkName(p))} (${fmtShort(p.price)})</button>`).join('')}
+          </div>
+          <div class="grid grid-cols-12 gap-2 text-xs pt-1">
+            <input id="new-drink-name" type="text" placeholder="${esc(tr("自訂酒水名稱（如：青島啤酒、清酒）"))}" class="col-span-12 sm:col-span-5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] outline-none" />
+            <input id="new-drink-unit" type="text" placeholder="${esc(tr("單位"))}" value="${esc(tr('瓶'))}" class="col-span-4 sm:col-span-2 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] outline-none" />
+            <input id="new-drink-price" type="number" min="0" step="10" placeholder="${esc(tr("單價 HK$"))}" class="col-span-5 sm:col-span-3 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] outline-none tabular-nums" />
+            <button id="add-drink-btn" type="button" class="col-span-3 sm:col-span-2 px-2.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90">${esc(tr("加入"))}</button>
+          </div>
+          <div>${rows}</div>
+        </div>`;
+    }
+
+    function renderMenuList() {
+      const q = state.search.trim().toLowerCase();
+      const drinkSearch = ['酒水', '飲品', '紅酒', '白酒', '啤酒', '香檳', '開瓶',
+        tr('酒水'), ...DRINK_PRESETS.flatMap(drink => [drink.name, drinkName(drink)])];
+      const showDrinks = state.activeCat === '全部'
+        && (!q || drinkSearch.some(term => term.toLowerCase().includes(q)));
+      const groups = [];
+
+      for (const cat of DISH_CATEGORIES) {
+        if (state.activeCat !== '全部' && state.activeCat !== cat) continue;
+        const items = MENU_ITEMS.filter(item => {
+          if (item.cat !== cat) return false;
+          if (state.onlySelected && !(state.draft.quantities[item.id] > 0)) return false;
+          if (q) {
+            const hay = `${item.name} ${item.cat} ${item.note} ${item.unit} ${dishName(item)} ${dishNote(item)} ${dishExplanation(item)} ${tr(item.cat)} ${dishUnit(item)}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+        if (items.length > 0) groups.push({ cat, items });
+      }
+
+      let html = '';
+      if (state.activeCat === '酒水') {
+        html = renderDrinksSection();
+      } else {
+        for (const g of groups) {
+          const isDessertCat = g.cat === '甜品';
+          if (isDessertCat && showDrinks && state.activeCat === '全部') {
+            html += renderDrinksSection();
+          }
+          html += `
+            <div class="menu-group bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+              <div class="group-header px-3.5 py-2.5 bg-[var(--secondary)]/60 border-b border-[var(--border)] flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-semibold text-sm">${esc(tr(g.cat))}</h3>
+                  ${isDessertCat
+                    ? `<span class="text-xs px-2 py-0.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">${esc(tr("甜品另計"))}</span>`
+                    : `<span class="text-xs text-[var(--muted-foreground)]">${esc(tr('{0} 道', g.items.length))}</span>`}
+                </div>
+              </div>
+              <div class="divide-y divide-[var(--border)]">
+                ${g.items.map(item => renderMenuRow(item)).join('')}
+              </div>
+            </div>`;
+        }
+        if (showDrinks && state.activeCat === '全部' && !groups.some(g => g.cat === '甜品')) {
+          html += renderDrinksSection();
+        }
+        if (!html) {
+          html = `<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center text-sm text-[var(--muted-foreground)]">${esc(tr("沒有符合篩選條件的菜品，試試清除搜尋關鍵字或篩選條件。"))}</div>`;
+        }
+      }
+      $('menu-list').innerHTML = html;
+    }
+
+    function renderMenuRow(item) {
+      const qty = Number(state.draft.quantities[item.id]) || 0;
+      const isSelected = qty > 0;
+      const isMarket = item.price === null;
+      const effectivePrice = getItemPrice(item);
+      const subtotal = effectivePrice !== null ? effectivePrice * qty : null;
+      const isPreorder = item.note.includes('預訂') || item.note.includes('需時');
+      const isPerPerson = item.unit === '每位';
+      const guests = Math.max(1, Number(state.config.guests) || 1);
+
+      return `
+        <div class="menu-row px-3.5 py-2.5 flex items-center justify-between gap-2.5 transition ${isSelected ? 'is-selected' : ''}" data-row="${item.id}">
+          <div class="min-w-0 flex-1 space-y-1">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="dish-name font-medium text-sm">${esc(dishName(item))}</span>
+            </div>
+            ${dishExplanation(item) ? `<p class="dish-notes">${esc(dishExplanation(item))}</p>` : ''}
+            ${dishNote(item) ? `<p class="dish-notes ${isPreorder ? 'preorder-note' : ''}">${esc(dishNote(item))}</p>` : ''}
+            <div class="dish-price flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+              ${isMarket
+                ? `<label class="inline-flex items-center gap-1 text-[var(--warning)] font-medium">
+                     <span>${esc(tr("時價 HK$"))}</span>
+                     <input type="number" min="0" step="50" placeholder="${esc(tr("填入報價"))}" data-market-price="${item.id}" value="${esc(state.draft.customPrices[item.id] || '')}" class="w-24 px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] tabular-nums font-normal" />
+                   </label>${item.unit !== tr("按報價") ? `<span class="text-[var(--muted-foreground)]">/ ${esc(dishUnit(item))}</span>` : ''}`
+                : `<span class="font-semibold tabular-nums">${fmt(item.price)}</span><span class="text-[var(--muted-foreground)]">/ ${esc(dishUnit(item))}</span>`}
+              <span class="line-total font-semibold tabular-nums"${isSelected ? '' : ' hidden'}>${isSelected ? esc(lineTotalLabel(subtotal)) : ''}</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            ${isPerPerson ? `<button type="button" data-item-set="${item.id}" data-val="${guests}" aria-label="${esc(tr('將 {0} 設為全員人數', dishName(item)))}" class="text-xs px-2 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] tabular-nums" title="${esc(tr("設為全員人數"))}">×${guests}</button>` : ''}
+            <div class="qty-stepper flex items-center rounded-lg border border-[var(--border)] bg-[var(--background)]">
+              <button type="button" data-item-step="${item.id}" data-delta="-1" aria-label="${esc(tr('減少 {0}', dishName(item)))}" class="px-2.5 py-1 text-sm hover:bg-[var(--secondary)] rounded-l-lg ${qty === 0 ? 'opacity-40' : ''}">−</button>
+              <span class="w-7 text-center text-sm font-semibold tabular-nums">${qty}</span>
+              <button type="button" data-item-step="${item.id}" data-delta="1" aria-label="${esc(tr('增加 {0}', dishName(item)))}" class="px-2.5 py-1 text-sm hover:bg-[var(--secondary)] rounded-r-lg">+</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function lineTotalLabel(subtotal) {
+      return subtotal === null ? tr('待報價') : tr('小計 {0}', fmt(subtotal));
+    }
+
+    function updateDishQuantity(id, quantity, button) {
+      if (quantity > 0) state.draft.quantities[id] = quantity;
+      else delete state.draft.quantities[id];
+
+      const row = document.querySelector(`[data-row="${id}"]`);
+      if (state.onlySelected && quantity === 0) {
+        renderMenuList();
+      } else if (row) {
+        const retainFocus = row.contains(document.activeElement);
+        row.outerHTML = renderMenuRow(MENU_MAP[id]);
+        if (retainFocus) {
+          const control = button.hasAttribute('data-item-step')
+            ? `[data-item-step="${id}"][data-delta="${button.dataset.delta}"]`
+            : `[data-item-set="${id}"]`;
+          document.querySelector(control)?.focus({ preventScroll: true });
+        }
+      }
+
+      renderKPIs();
+      renderCategoryStrip();
+      renderCart();
+      persistDraft();
+    }
+
+    function buildCartHTML(prefix) {
+      const t = calcTotals();
+      const selectedMain = MENU_ITEMS.filter(i => !i.isDessert && (state.draft.quantities[i.id] || 0) > 0);
+      const selectedDessert = MENU_ITEMS.filter(i => i.isDessert && (state.draft.quantities[i.id] || 0) > 0);
+      const selectedDrinks = (state.draft.drinks || []).filter(d => (Number(d.qty) || 0) > 0);
+
+      const renderMiniList = (items, isDrink = false) => items.map(it => {
+        if (isDrink) {
+          const sub = (Number(it.price) || 0) * (Number(it.qty) || 0);
+          return `<div class="flex items-center justify-between gap-2 py-1 text-xs">
+            <span class="truncate flex-1">🍷 ${esc(drinkName(it))} ×${it.qty}</span>
+            <span class="tabular-nums font-medium shrink-0">${fmtShort(sub)}</span>
+            <button type="button" data-drink-del="${esc(it.id)}" class="text-[var(--muted-foreground)] hover:text-[var(--error)]">✕</button>
+          </div>`;
+        }
+        const qty = state.draft.quantities[it.id];
+        const price = getItemPrice(it);
+        return `<div class="flex items-center justify-between gap-2 py-1 text-xs">
+          <span class="truncate flex-1" title="${esc(dishName(it))}">${esc(dishName(it))} <span class="text-[var(--muted-foreground)]">×${qty}</span></span>
+          <span class="tabular-nums font-medium shrink-0">${price !== null ? fmtShort(price * qty) : tr("待報價")}</span>
+          <button type="button" data-item-set="${it.id}" data-val="0" class="text-[var(--muted-foreground)] hover:text-[var(--error)]">✕</button>
+        </div>`;
+      }).join('');
+
+      return `
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold text-sm">${esc(tr("當前菜單方案"))}</h2>
+            <span class="text-xs text-[var(--muted-foreground)] tabular-nums">${esc(tr('已選 {0} 項', t.totalSelectedTypes))}</span>
+          </div>
+
+          ${prefix === 'mob' ? `
+            <div class="drawer-budget" aria-live="polite">
+              <div><span>${esc(tr("預計總額（含甜品）"))}</span> <strong>${fmt(t.grandTotal)}</strong></div>
+              <strong class="drawer-balance" data-over="${t.grandRemaining < 0}">${esc(budgetBalance(t.grandRemaining))}</strong>
+            </div>` : ''}
+
+          <div class="space-y-2 text-xs">
+            <div>
+              <label for="${prefix}-author" class="block text-[var(--muted-foreground)] mb-1">${esc(tr("填寫人 / 方案名稱（方便匯總同事口味）"))}</label>
+              <input id="${prefix}-author" data-draft-field="author" type="text" value="${esc(state.draft.author)}" placeholder="${esc(tr("例如：Alice、王小明、最終定稿"))}" class="w-full px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] outline-none text-sm" />
+            </div>
+            <div>
+              <label for="${prefix}-notes" class="block text-[var(--muted-foreground)] mb-1">${esc(tr("口味偏好 / 忌口備註"))}</label>
+              <input id="${prefix}-notes" data-draft-field="notes" type="text" value="${esc(state.draft.notes)}" placeholder="${esc(tr("例如：不吃辣、海鮮過敏、想吃烤鴨"))}" class="w-full px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] outline-none text-xs" />
+            </div>
+          </div>
+
+          <!-- Primary Action Buttons -->
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <button type="button" data-action="save-plan" class="col-span-2 py-2 px-3 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold hover:opacity-90 transition">
+              ${esc(tr("💾 保存此菜單方案"))}
+            </button>
+            <button type="button" data-action="export-json" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium hover:opacity-90">
+              ${esc(tr("⬇ 匯出 JSON"))}
+            </button>
+            <button type="button" data-action="export-csv" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium hover:opacity-90">
+              ${esc(tr("📊 匯出 CSV"))}
+            </button>
+            <button type="button" data-action="copy-text" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] font-medium">
+              ${esc(tr("📋 複製文字清單"))}
+            </button>
+            <button type="button" data-action="clear-draft" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:text-[var(--error)] font-medium">
+              ${esc(tr("🗑 清空重選"))}
+            </button>
+          </div>
+
+          <!-- Selected Items Breakdown -->
+          <div class="border-t border-[var(--border)] pt-2.5 space-y-2.5 max-h-[38vh] overflow-y-auto pr-1">
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-[var(--muted-foreground)] mb-1">
+                <span>${esc(tr('正餐菜品（{0} 道）', selectedMain.length))}</span>
+                <span class="tabular-nums text-[var(--foreground)]">${fmt(t.foodRaw)}</span>
+              </div>
+              ${selectedMain.length ? renderMiniList(selectedMain) : `<div class="text-xs text-[var(--muted-foreground)] py-1">${esc(tr("尚未選擇正餐菜品"))}</div>`}
+            </div>
+
+            ${selectedDrinks.length ? `
+            <div class="border-t border-[var(--border)] pt-2">
+              <div class="flex justify-between text-xs font-semibold text-[var(--muted-foreground)] mb-1">
+                <span>${esc(tr('酒水（{0} 項）', selectedDrinks.length))}</span>
+                <span class="tabular-nums text-[var(--foreground)]">${fmt(t.drinksRaw)}</span>
+              </div>
+              ${renderMiniList(selectedDrinks, true)}
+            </div>` : ''}
+
+            <div class="border-t border-[var(--border)] pt-2 flex justify-between text-xs text-[var(--muted-foreground)] tabular-nums">
+              <span>${esc(tr('茶位（{0} 位 × {1}）＋服務費（{2}%）', t.guests, fmtShort(t.teaPP), state.config.serviceRate))}</span>
+              <span class="text-[var(--foreground)] font-medium">${fmtShort(t.teaTotal)} + ${fmtShort(t.mainFee)}</span>
+            </div>
+
+            <div class="border-t border-[var(--border)] pt-2">
+              <div class="flex justify-between text-xs font-semibold text-[var(--muted-foreground)] mb-1">
+                <span>${esc(tr('甜品（{0} 項，另算）', selectedDessert.length))}</span>
+                <span class="tabular-nums text-[var(--foreground)]">${esc(tr('{0}（含服務費）', fmt(t.dessertTotal)))}</span>
+              </div>
+              ${selectedDessert.length ? renderMiniList(selectedDessert) : `<div class="text-xs text-[var(--muted-foreground)] py-1">${esc(tr("尚未選擇甜品"))}</div>`}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderCart() {
+      const desktopHTML = buildCartHTML('desk');
+      const mobileHTML = buildCartHTML('mob');
+      const activeEl = document.activeElement;
+      const activeId = activeEl ? activeEl.id : null;
+      const selStart = activeEl && typeof activeEl.selectionStart === 'number' ? activeEl.selectionStart : null;
+
+      $('cart-inner').innerHTML = desktopHTML;
+      $('mobile-cart-inner').innerHTML = mobileHTML;
+
+      if (activeId && $(activeId)) {
+        const el = $(activeId);
+        el.focus();
+        if (selStart !== null && el.setSelectionRange) {
+          try { el.setSelectionRange(selStart, selStart); } catch {}
+        }
+      }
+    }
+
+    function renderSavedPlans() {
+      const list = $('saved-list');
+      if (!state.savedPlans.length) {
+        list.innerHTML = `<div class="md:col-span-2 bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center text-sm text-[var(--muted-foreground)]">
+          ${esc(tr("尚未保存任何菜單方案。您可以在「點菜選單」填寫同事姓名後點「💾 保存此菜單方案」，或點上方「📥 匯入同事 JSON」。"))}
+        </div>`;
+        return;
+      }
+
+      list.innerHTML = state.savedPlans.map(plan => {
+        const t = calcTotals(plan, plan.config || state.config);
+        const over = t.grandRemaining < 0;
+        const dt = plan.updatedAt ? new Date(plan.updatedAt).toLocaleString(uiLocale(), { month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' }) : '';
+        return `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-semibold text-sm">${esc(plan.author || tr("未命名方案"))}</h3>
+                  <div class="text-xs text-[var(--muted-foreground)]">${esc(dt)} · ${esc(tr('{0} 人 · 已選 {1} 項', t.guests, t.totalSelectedTypes))}</div>
+                </div>
+                <span class="text-xs px-2 py-0.5 rounded-full font-medium tabular-nums" style="background:color-mix(in srgb, ${over ? 'var(--error)' : 'var(--success)'} 15%, transparent);color:${over ? 'var(--error)' : 'var(--success)'}">
+                  ${esc(budgetBalance(t.grandRemaining))}
+                </span>
+              </div>
+              ${plan.notes ? `<div class="text-xs px-2.5 py-1.5 rounded-lg bg-[var(--secondary)]/70 text-[var(--foreground)]">${esc(tr('備註：{0}', plan.notes))}</div>` : ''}
+              <div class="grid grid-cols-2 gap-2 text-xs tabular-nums pt-1">
+                <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+                  <div class="text-[var(--muted-foreground)]">${esc(tr("正餐含酒水茶費"))}</div>
+                  <div class="font-bold text-sm mt-0.5">${fmt(t.mainTotal)}</div>
+                  <div class="text-[var(--muted-foreground)]">${esc(tr('人均 {0}', fmt(t.mainPP)))} / ${fmtShort(t.capPP)}</div>
+                </div>
+                <div class="p-2 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+                  <div class="text-[var(--muted-foreground)]">${esc(tr("甜品另算（含費）"))}</div>
+                  <div class="font-bold text-sm mt-0.5">${fmt(t.dessertTotal)}</div>
+                  <div class="text-[var(--muted-foreground)]">${esc(tr('全場 {0}', fmt(t.grandTotal)))}</div>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-[var(--border)] text-xs">
+              <button type="button" data-plan-load="${esc(plan.id)}" class="flex-1 py-1.5 px-2.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90">${esc(tr("載入編輯"))}</button>
+              <button type="button" data-plan-export="${esc(plan.id)}" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)] font-medium">${esc(tr("匯出 JSON"))}</button>
+              <button type="button" data-plan-del="${esc(plan.id)}" class="py-1.5 px-2.5 rounded-lg border border-[var(--border)] hover:text-[var(--error)]">${esc(tr("刪除"))}</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function computeSummaryData() {
+      const includedPlans = state.savedPlans.filter(p => !state.summaryExcludedIds[p.id]);
+      const dishStats = {};
+      const notesList = [];
+
+      for (const p of includedPlans) {
+        const who = p.author || tr("未命名");
+        if (p.notes && p.notes.trim()) notesList.push({ who, notes: p.notes.trim() });
+        for (const [id, qty] of Object.entries(p.quantities || {})) {
+          const q = Number(qty) || 0;
+          if (q <= 0 || !MENU_MAP[id]) continue;
+          if (!dishStats[id]) dishStats[id] = { item: MENU_MAP[id], votes: 0, totalQty: 0, voters: [] };
+          dishStats[id].votes += 1;
+          dishStats[id].totalQty += q;
+          dishStats[id].voters.push(`${who}(×${q})`);
+        }
+      }
+
+      const allStats = Object.values(dishStats).sort((a, b) => b.votes - a.votes || b.totalQty - a.totalQty);
+      return {
+        includedPlans,
+        notesList,
+        mainStats: allStats.filter(s => !s.item.isDessert),
+        dessertStats: allStats.filter(s => s.item.isDessert)
+      };
+    }
+
+    function renderSummary() {
+      const selEl = $('summary-plan-selector');
+      if (!state.savedPlans.length) {
+        selEl.innerHTML = `<span class="text-[var(--muted-foreground)]">${esc(tr("尚無已保存的同事方案。請先在「點菜選單」保存或於「已保存」頁面匯入同事的 JSON。"))}</span>`;
+        $('summary-content').innerHTML = '';
+        return;
+      }
+
+      selEl.innerHTML = `<span class="text-[var(--muted-foreground)] self-center mr-1">${esc(tr("納入統計："))}</span>` + state.savedPlans.map(p => {
+        const checked = !state.summaryExcludedIds[p.id];
+        return `<label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-[var(--border)] cursor-pointer ${checked ? 'bg-[var(--primary)]/10 border-[var(--primary)]/40' : 'bg-[var(--background)] opacity-60'}">
+          <input type="checkbox" data-sum-toggle="${esc(p.id)}" ${checked ? 'checked' : ''} class="accent-[var(--primary)]" />
+          <span class="font-medium">${esc(p.author || tr("未命名"))}</span>
+        </label>`;
+      }).join('');
+
+      const data = computeSummaryData();
+      const totalVoters = data.includedPlans.length;
+      if (totalVoters === 0) {
+        $('summary-content').innerHTML = `<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 text-center text-sm text-[var(--muted-foreground)]">${esc(tr("請至少勾選一個方案進行匯總。"))}</div>`;
+        return;
+      }
+
+      const renderTable = (title, list) => `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+          <div class="px-4 py-2.5 bg-[var(--secondary)]/60 border-b border-[var(--border)] flex items-center justify-between">
+            <h3 class="font-semibold text-sm">${title} · ${esc(tr('{0} 道菜獲選', list.length))}</h3>
+            <span class="text-xs text-[var(--muted-foreground)]">${esc(tr('共 {0} 份方案參與統計', totalVoters))}</span>
+          </div>
+          ${list.length === 0
+            ? `<div class="p-6 text-center text-xs text-[var(--muted-foreground)]">${esc(tr("暫無被點選的項目"))}</div>`
+            : `<div class="overflow-x-auto">
+                <table class="w-full text-xs text-left">
+                  <thead class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                    <tr>
+                      <th class="py-2 px-3">${esc(tr("菜名 / 類別"))}</th>
+                      <th class="py-2 px-3 text-right">${esc(tr("單價"))}</th>
+                      <th class="py-2 px-3 w-32">${esc(tr("票數佔比"))}</th>
+                      <th class="py-2 px-3 text-right">${esc(tr("建議份數"))}</th>
+                      <th class="py-2 px-3">${esc(tr("選擇同事"))}</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[var(--border)]">
+                    ${list.map(s => {
+                      const pct = Math.round((s.votes / totalVoters) * 100);
+                      const avgQty = Math.max(1, Math.round(s.totalQty / s.votes));
+                      return `<tr>
+                        <td class="py-2 px-3">
+                          <div class="font-medium text-sm">${esc(dishName(s.item))}</div>
+                          <div class="text-[var(--muted-foreground)]">${esc(tr(s.item.cat))} · ${esc(dishUnit(s.item))}</div>
+                        </td>
+                        <td class="py-2 px-3 text-right tabular-nums font-medium">${s.item.price !== null ? fmt(s.item.price) : tr("時價")}</td>
+                        <td class="py-2 px-3">
+                          <div class="flex items-center gap-2 tabular-nums">
+                            <span class="font-bold text-[var(--primary)] w-10">${s.votes}/${totalVoters}</span>
+                            <div class="flex-1 h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+                              <div class="h-full bg-[var(--primary)] rounded-full" style="width:${pct}%"></div>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="py-2 px-3 text-right tabular-nums">${esc(tr('平均 {0}', avgQty))}</td>
+                        <td class="py-2 px-3">
+                          <div class="flex flex-wrap gap-1">
+                            ${s.voters.map(v => `<span class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">${esc(v)}</span>`).join('')}
+                          </div>
+                        </td>
+                      </tr>`;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>`}
+        </div>`;
+
+      const notesHTML = `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+          <h3 class="font-semibold text-sm">${esc(tr("💬 同事口味偏好與忌口備註匯總"))}</h3>
+          ${data.notesList.length
+            ? `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                ${data.notesList.map(n => `<div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+                  <span class="font-semibold text-[var(--primary)]">${esc(n.who)}：</span>${esc(n.notes)}
+                </div>`).join('')}
+              </div>`
+            : `<div class="text-xs text-[var(--muted-foreground)]">${esc(tr("目前納入統計的方案沒有填寫特殊忌口備註。"))}</div>`}
+        </div>`;
+
+      $('summary-content').innerHTML = notesHTML
+        + renderTable(tr("🍽 正餐熱門菜品排行（計入預算上限）"), data.mainStats)
+        + renderTable(tr("🍮 甜品熱門排行（另算 Buffer）"), data.dessertStats);
+    }
+
+    function renderTabs() {
+      ['menu', 'saved', 'summary'].forEach(tab => {
+        $('view-' + tab).classList.toggle('hidden', state.activeTab !== tab);
+      });
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.activeTab;
+        btn.setAttribute('aria-current', active ? 'page' : 'false');
+      });
+      $('mobile-bar').classList.toggle('hidden', state.activeTab !== 'menu');
+    }
+
+    function renderFilterChips() {
+      const styleChip = (el, active) => {
+        el.style.backgroundColor = active ? 'var(--primary)' : 'var(--background)';
+        el.style.color = active ? 'var(--primary-foreground)' : 'var(--foreground)';
+        el.style.borderColor = active ? 'transparent' : 'var(--border)';
+      };
+      styleChip($('flt-selected'), state.onlySelected);
+      $('flt-selected').setAttribute('aria-pressed', state.onlySelected);
+    }
+
+    function renderAll() {
+      renderTabs();
+      renderKPIs();
+      renderFilterChips();
+      renderCategoryStrip();
+      if (state.activeTab === 'menu') {
+        renderMenuList();
+        renderCart();
+      } else if (state.activeTab === 'saved') {
+        renderSavedPlans();
+      } else if (state.activeTab === 'summary') {
+        renderSummary();
+      }
+      persistDraft();
+    }
+
+    // Actions
+    function saveCurrentPlan() {
+      const t = calcTotals();
+      if (t.totalSelectedTypes === 0) {
+        showToast(tr("請先至少選擇一道菜品或酒水再保存"));
+        return;
+      }
+      const author = (state.draft.author || '').trim() || tr("方案 {0}", state.savedPlans.length + 1);
+      state.draft.author = author;
+      const planObj = {
+        id: state.draft.id || uid(),
+        author,
+        notes: (state.draft.notes || '').trim(),
+        quantities: { ...state.draft.quantities },
+        customPrices: { ...state.draft.customPrices },
+        drinks: JSON.parse(JSON.stringify(state.draft.drinks || [])),
+        config: { ...state.config },
+        updatedAt: new Date().toISOString()
+      };
+      const idx = state.savedPlans.findIndex(p => p.id === planObj.id);
+      if (idx >= 0) {
+        state.savedPlans[idx] = planObj;
+      } else {
+        state.savedPlans.unshift(planObj);
+      }
+      state.draft.id = planObj.id;
+      persistPlans();
+      renderAll();
+      showToast(tr("已保存方案：「{0}」", author));
+    }
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPlanJSON(planObj) {
+      const payload = {
+        app: 'LegacyHouseDinnerPlanner',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        plans: [planObj]
+      };
+      const safeName = (planObj.author || 'menu').replace(/[\\/:*?"<>|\s]+/g, '_');
+      downloadFile(tr("彤福軒點菜_{0}.json", safeName), JSON.stringify(payload, null, 2), 'application/json;charset=utf-8');
+      showToast(tr("已匯出 JSON 檔案（可傳給組織者匯入）"));
+    }
+
+    function exportCurrentCSV() {
+      const t = calcTotals();
+      const rows = [
+        [tr("彤福軒聚餐菜單明細"), state.draft.author || tr("未命名方案"), tr("匯出時間"), new Date().toLocaleString(uiLocale())],
+        [tr("用餐人數"), t.guests, tr("每位預算上限(HKD)"), t.capPP, tr("正餐總預算上限(HKD)"), t.capTotal],
+        [tr("茶位費/位(HKD)"), t.teaPP, tr("服務費率(%)"), state.config.serviceRate, tr("口味備註"), state.draft.notes || ''],
+        [],
+        [tr("歸類"), tr("類別"), tr("菜品/項目名稱"), tr("計價單位"), tr("單價(HKD)"), tr("數量"), tr("小計(HKD)"), tr("備註")]
+      ];
+
+      for (const item of MENU_ITEMS) {
+        const q = Number(state.draft.quantities[item.id]) || 0;
+        if (q <= 0) continue;
+        const p = getItemPrice(item);
+        rows.push([
+          item.isDessert ? tr("甜品(另算Buffer)") : tr("正餐(計入上限)"),
+          tr(item.cat), dishName(item), dishUnit(item),
+          p !== null ? p : tr("待報價"), q, p !== null ? roundMoney(p * q) : tr("待報價"), [dishNote(item), dishExplanation(item)].filter(Boolean).join(' / ')
+        ]);
+      }
+      for (const d of (state.draft.drinks || [])) {
+        if ((Number(d.qty) || 0) <= 0) continue;
+        rows.push([tr("酒水(計入上限)"), tr('酒水'), drinkName(d), tr(d.unit || '項'), d.price, d.qty, d.price * d.qty, '']);
+      }
+      rows.push([tr("茶位(計入上限)"), tr('茶位'), tr("茗茶茶位費"), tr('每位'), t.teaPP, t.guests, t.teaTotal, '']);
+      rows.push([]);
+      rows.push([tr("費用匯總"), tr("項目"), tr("原價小計(HKD)"), tr("服務費({0}%)", state.config.serviceRate), tr("含費總計(HKD)"), tr("人均(HKD)"), tr("與上限對比")]);
+      rows.push([tr("正餐預算池"), tr("菜品+酒水+茶位"), roundMoney(t.mainSubtotal), roundMoney(t.mainFee), roundMoney(t.mainTotal), roundMoney(t.mainPP), budgetBalance(t.remaining)]);
+      rows.push([tr("甜品Buffer"), tr("甜品另算"), roundMoney(t.dessertRaw), roundMoney(t.dessertFee), roundMoney(t.dessertTotal), roundMoney(t.dessertPP), tr("不計上限")]);
+      rows.push([tr("全場總計"), tr("正餐+甜品"), roundMoney(t.mainSubtotal + t.dessertRaw), roundMoney(t.mainFee + t.dessertFee), roundMoney(t.grandTotal), roundMoney(t.grandPP), budgetBalance(t.grandRemaining)]);
+      if (t.tbdCount) rows.push([quoteWarning(t.tbdCount)]);
+
+      const csv = '\uFEFF' + rows.map(r => r.map(c => `"${String(c ?? '').replace(/"/g, '""')}"`).join(',')).join('\n');
+      const safeName = (state.draft.author || tr("菜單")).replace(/[\\/:*?"<>|\s]+/g, '_');
+      downloadFile(tr("彤福軒預算表_{0}.csv", safeName), csv, 'text/csv;charset=utf-8');
+      showToast(tr("已匯出 Excel 相容 CSV 檔案"));
+    }
+
+    function buildCurrentTextSummary() {
+      const t = calcTotals();
+      const lines = [
+        tr("【彤福軒晚市點菜方案】{0}", state.draft.author ? ' - ' + state.draft.author : ''),
+        tr("人數：{0}人｜預算上限：{1}/人（共 {2}，含茶位與 {3}% 服務費）", t.guests, fmt(t.capPP), fmt(t.capTotal), state.config.serviceRate),
+        state.draft.notes ? tr("口味/忌口備註：{0}", state.draft.notes) : null,
+        '',
+        tr("▌正餐菜品（計入上限）：")
+      ].filter(x => x !== null);
+
+      const mainItems = MENU_ITEMS.filter(i => !i.isDessert && (state.draft.quantities[i.id] || 0) > 0);
+      if (!mainItems.length) lines.push('  （無）');
+      mainItems.forEach(i => {
+        const q = state.draft.quantities[i.id];
+        const p = getItemPrice(i);
+        lines.push(`  • ${dishName(i)} ×${q} ${dishUnit(i)} — ${p !== null ? fmt(p * q) : tr("時價待報")}${dishNote(i) ? `（${dishNote(i)}）` : ''}`);
+      });
+
+      const drinks = (state.draft.drinks || []).filter(d => (Number(d.qty) || 0) > 0);
+      if (drinks.length) {
+        lines.push('', tr("▌酒水（計入上限）："));
+        drinks.forEach(d => lines.push(`  • ${drinkName(d)} ×${d.qty} ${tr(d.unit || '')} — ${fmt(d.price * d.qty)}`));
+      }
+
+      lines.push(
+        '',
+        tr("▌正餐小計：菜品 {0} + 酒水 {1} + 茶位 {2} + 服務費({3}%) {4}", fmt(t.foodRaw), fmt(t.drinksRaw), fmt(t.teaTotal), state.config.serviceRate, fmt(t.mainFee)),
+        tr("👉 正餐含費總計：{0}（人均 {1}）｜{2}", fmt(t.mainTotal), fmt(t.mainPP), budgetBalance(t.remaining))
+      );
+
+      const desserts = MENU_ITEMS.filter(i => i.isDessert && (state.draft.quantities[i.id] || 0) > 0);
+      lines.push('', tr("▌甜品（另算 Buffer，不計上限）："));
+      if (!desserts.length) {
+        lines.push('  （暫未選擇）');
+      } else {
+        desserts.forEach(i => {
+          const q = state.draft.quantities[i.id];
+          lines.push(`  • ${dishName(i)} ×${q} ${dishUnit(i)} — ${fmt(i.price * q)}`);
+        });
+        lines.push(tr("👉 甜品含費總計：{0}（人均 {1}）", fmt(t.dessertTotal), fmt(t.dessertPP)));
+      }
+      lines.push('', tr("🧾 全場預計總帳單：{0}（人均 {1}）｜{2}", fmt(t.grandTotal), fmt(t.grandPP), budgetBalance(t.grandRemaining)));
+      if (t.tbdCount) lines.push(quoteWarning(t.tbdCount));
+      return lines.join('\n');
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast(successMsg);
+      }
+    }
+
+    function exportSummaryCSV() {
+      const data = computeSummaryData();
+      if (!data.includedPlans.length) { showToast(tr("請先保存或勾選同事方案")); return; }
+      const totalVoters = data.includedPlans.length;
+      const rows = [
+        [tr("彤福軒聚餐同事選擇匯總表"), tr("參與統計方案數：{0}", totalVoters), tr("匯出時間"), new Date().toLocaleString(uiLocale())],
+        [],
+        [tr("歸類"), tr("類別"), tr("菜名"), tr("計價單位"), tr("單價(HKD)"), tr("得票數"), tr("得票率"), tr("平均建議份數"), tr("選擇同事名單")]
+      ];
+      [...data.mainStats, ...data.dessertStats].forEach(s => {
+        rows.push([
+          s.item.isDessert ? tr("甜品(另算)") : tr("正餐(計上限)"),
+          tr(s.item.cat), dishName(s.item), dishUnit(s.item),
+          s.item.price !== null ? s.item.price : tr("時價"),
+          s.votes, Math.round((s.votes / totalVoters) * 100) + '%',
+          Math.max(1, Math.round(s.totalQty / s.votes)),
+          s.voters.join('、')
+        ]);
+      });
+      if (data.notesList.length) {
+        rows.push([], [tr("同事忌口與口味備註")]);
+        data.notesList.forEach(n => rows.push([n.who, n.notes]));
+      }
+      const csv = '\uFEFF' + rows.map(r => r.map(c => `"${String(c ?? '').replace(/"/g, '""')}"`).join(',')).join('\n');
+      downloadFile(tr("彤福軒_同事口味匯總統計.csv"), csv, 'text/csv;charset=utf-8');
+      showToast(tr("已匯出同事匯總 CSV"));
+    }
+
+    function generateFinalFromSummary() {
+      const data = computeSummaryData();
+      if (!data.includedPlans.length) { showToast(tr("沒有可匯總的方案")); return; }
+      const minVotes = Math.max(1, Number($('merge-min-votes').value) || 1);
+      const newQty = {};
+      let added = 0;
+      [...data.mainStats, ...data.dessertStats].forEach(s => {
+        if (s.votes >= minVotes) {
+          newQty[s.item.id] = Math.max(1, Math.round(s.totalQty / s.votes));
+          added++;
+        }
+      });
+      if (added === 0) {
+        showToast(tr("沒有達到 ≥ {0} 票的菜品，請調低門檻", minVotes));
+        return;
+      }
+      state.draft = {
+        id: null,
+        author: tr("匯總定稿 (≥{0}票)", minVotes),
+        notes: data.notesList.map(n => `${n.who}:${n.notes}`).join('；'),
+        quantities: newQty,
+        customPrices: { ...state.draft.customPrices },
+        drinks: JSON.parse(JSON.stringify(state.draft.drinks || []))
+      };
+      state.activeTab = 'menu';
+      state.onlySelected = false;
+      renderAll();
+      showToast(tr("已帶入 {0} 道熱門菜品，可直接微調控制預算", added));
+    }
+
+    // Event Wiring
+    document.addEventListener('click', e => {
+      const tabBtn = e.target.closest('.tab-btn');
+      if (tabBtn) {
+        state.activeTab = tabBtn.dataset.tab;
+        renderAll();
+        return;
+      }
+
+      const rateBtn = e.target.closest('.rate-preset');
+      if (rateBtn) {
+        state.config.serviceRate = Number(rateBtn.dataset.rate);
+        syncConfigInputs();
+        renderKPIs();
+        if (state.activeTab === 'menu') renderCart();
+        persistDraft();
+        return;
+      }
+
+      const catBtn = e.target.closest('.cat-btn');
+      if (catBtn) {
+        selectCategory(catBtn.dataset.cat);
+        document.querySelector(`[data-cat="${CSS.escape(state.activeCat)}"]`)?.focus({ preventScroll: true });
+        return;
+      }
+
+      const stepBtn = e.target.closest('[data-item-step]');
+      if (stepBtn) {
+        const id = stepBtn.dataset.itemStep;
+        const delta = Number(stepBtn.dataset.delta);
+        const next = Math.max(0, (Number(state.draft.quantities[id]) || 0) + delta);
+        updateDishQuantity(id, next, stepBtn);
+        return;
+      }
+
+      const setBtn = e.target.closest('[data-item-set]');
+      if (setBtn) {
+        const id = setBtn.dataset.itemSet;
+        const val = Math.max(0, Number(setBtn.dataset.val) || 0);
+        updateDishQuantity(id, val, setBtn);
+        return;
+      }
+
+      const presetBtn = e.target.closest('[data-drink-preset]');
+      if (presetBtn) {
+        const p = DRINK_PRESETS[Number(presetBtn.dataset.drinkPreset)];
+        if (p) {
+          const existing = state.draft.drinks.find(d => d.name === p.name && d.price === p.price);
+          if (existing) existing.qty = (Number(existing.qty) || 0) + 1;
+          else state.draft.drinks.push({ id: uid(), name: p.name, unit: p.unit, price: p.price, qty: 1 });
+          renderKPIs();
+          renderCategoryStrip();
+          renderMenuList();
+          renderCart();
+          persistDraft();
+        }
+        return;
+      }
+
+      if (e.target.id === 'add-drink-btn') {
+        const name = ($('new-drink-name').value || '').trim();
+        const unit = ($('new-drink-unit').value || '').trim() || '項';
+        const price = Math.max(0, Number($('new-drink-price').value) || 0);
+        if (!name) { showToast(tr("請輸入酒水名稱")); return; }
+        state.draft.drinks.push({ id: uid(), name, unit, price, qty: 1 });
+        renderKPIs();
+        renderCategoryStrip();
+        renderMenuList();
+        renderCart();
+        persistDraft();
+        showToast(tr("已加入酒水：{0}", name));
+        return;
+      }
+
+      const dStep = e.target.closest('[data-drink-step]');
+      if (dStep) {
+        const d = state.draft.drinks.find(x => x.id === dStep.dataset.drinkStep);
+        if (d) {
+          d.qty = Math.max(0, (Number(d.qty) || 0) + Number(dStep.dataset.delta));
+          if (d.qty === 0) state.draft.drinks = state.draft.drinks.filter(x => x.id !== d.id);
+          renderKPIs();
+          renderCategoryStrip();
+          renderMenuList();
+          renderCart();
+          persistDraft();
+        }
+        return;
+      }
+
+      const dDel = e.target.closest('[data-drink-del]');
+      if (dDel) {
+        state.draft.drinks = state.draft.drinks.filter(x => x.id !== dDel.dataset.drinkDel);
+        renderKPIs();
+        renderCategoryStrip();
+        renderMenuList();
+        renderCart();
+        persistDraft();
+        return;
+      }
+
+      const actionBtn = e.target.closest('[data-action]');
+      if (actionBtn) {
+        const act = actionBtn.dataset.action;
+        if (act === 'save-plan') saveCurrentPlan();
+        else if (act === 'export-json') {
+          exportPlanJSON({
+            id: state.draft.id || uid(),
+            author: (state.draft.author || '').trim() || tr("未命名方案"),
+            notes: (state.draft.notes || '').trim(),
+            quantities: { ...state.draft.quantities },
+            customPrices: { ...state.draft.customPrices },
+            drinks: JSON.parse(JSON.stringify(state.draft.drinks || [])),
+            config: { ...state.config },
+            updatedAt: new Date().toISOString()
+          });
+        }
+        else if (act === 'export-csv') exportCurrentCSV();
+        else if (act === 'copy-text') copyText(buildCurrentTextSummary(), tr("已複製文字版菜單清單"));
+        else if (act === 'clear-draft') {
+          if (!confirm(tr("確定要清空當前已選菜品與酒水，重新開始嗎？（已保存的方案不會被刪除）"))) return;
+          state.draft = { id: null, author: '', notes: '', quantities: {}, customPrices: {}, drinks: [] };
+          renderAll();
+          showToast(tr("已清空當前選擇"));
+        }
+        return;
+      }
+
+      const loadBtn = e.target.closest('[data-plan-load]');
+      if (loadBtn) {
+        const plan = state.savedPlans.find(p => p.id === loadBtn.dataset.planLoad);
+        if (plan) {
+          state.draft = {
+            id: plan.id,
+            author: plan.author || '',
+            notes: plan.notes || '',
+            quantities: { ...(plan.quantities || {}) },
+            customPrices: { ...(plan.customPrices || {}) },
+            drinks: JSON.parse(JSON.stringify(plan.drinks || []))
+          };
+          if (plan.config) {
+            state.config = { ...state.config, ...plan.config };
+            syncConfigInputs();
+          }
+          state.activeTab = 'menu';
+          renderAll();
+          showToast(tr("已載入方案：「{0}」", plan.author || tr("未命名")));
+        }
+        return;
+      }
+
+      const expBtn = e.target.closest('[data-plan-export]');
+      if (expBtn) {
+        const plan = state.savedPlans.find(p => p.id === expBtn.dataset.planExport);
+        if (plan) exportPlanJSON(plan);
+        return;
+      }
+
+      const delBtn = e.target.closest('[data-plan-del]');
+      if (delBtn) {
+        const plan = state.savedPlans.find(p => p.id === delBtn.dataset.planDel);
+        if (!plan || !confirm(tr("確定刪除已保存方案「{0}」嗎？", plan.author || tr("未命名")))) return;
+        state.savedPlans = state.savedPlans.filter(p => p.id !== plan.id);
+        if (state.draft.id === plan.id) state.draft.id = null;
+        persistPlans();
+        renderAll();
+        showToast(tr("已刪除方案"));
+        return;
+      }
+    });
+
+    document.addEventListener('input', e => {
+      const t = e.target;
+      if (t.id === 'cfg-guests' || t.id === 'cfg-budget-pp' || t.id === 'cfg-tea-pp' || t.id === 'cfg-service-rate') {
+        state.config.guests = Math.max(1, Number($('cfg-guests').value) || 1);
+        state.config.budgetPerPerson = Math.max(0, Number($('cfg-budget-pp').value) || 0);
+        state.config.teaPerPerson = Math.max(0, Number($('cfg-tea-pp').value) || 0);
+        state.config.serviceRate = Math.max(0, Number($('cfg-service-rate').value) || 0);
+        renderKPIs();
+        if (state.activeTab === 'menu') { renderMenuList(); renderCart(); }
+        persistDraft();
+        return;
+      }
+
+      if (t.id === 'menu-search') {
+        state.search = t.value;
+        $('clear-search').classList.toggle('hidden', !t.value);
+        renderMenuList();
+        return;
+      }
+
+      if (t.dataset.marketPrice) {
+        const id = t.dataset.marketPrice;
+        const val = Number(t.value);
+        if (val > 0) state.draft.customPrices[id] = val;
+        else delete state.draft.customPrices[id];
+        const quantity = Number(state.draft.quantities[id]) || 0;
+        if (quantity > 0) {
+          t.closest('.menu-row').querySelector('.line-total').textContent = lineTotalLabel(val > 0 ? val * quantity : null);
+        }
+        renderKPIs();
+        renderCart();
+        persistDraft();
+        return;
+      }
+
+      if (t.dataset.drinkPrice) {
+        const d = state.draft.drinks.find(x => x.id === t.dataset.drinkPrice);
+        if (d) {
+          d.price = Math.max(0, Number(t.value) || 0);
+          t.closest('.drink-row').querySelector('.drink-subtotal').textContent = fmtShort(d.price * (Number(d.qty) || 0));
+          renderKPIs();
+          renderCart();
+          persistDraft();
+        }
+        return;
+      }
+
+      if (t.dataset.draftField) {
+        state.draft[t.dataset.draftField] = t.value;
+        const otherPrefix = t.id.startsWith('desk-') ? 'mob-' : 'desk-';
+        const mirror = $(otherPrefix + t.dataset.draftField);
+        if (mirror && mirror !== t) mirror.value = t.value;
+        persistDraft();
+        return;
+      }
+    });
+
+    $('category-select').addEventListener('change', e => selectCategory(e.target.value));
+
+    document.addEventListener('change', e => {
+      if (e.target.dataset.sumToggle) {
+        const id = e.target.dataset.sumToggle;
+        if (e.target.checked) delete state.summaryExcludedIds[id];
+        else state.summaryExcludedIds[id] = true;
+        renderSummary();
+      }
+    });
+
+    $('clear-search').addEventListener('click', () => {
+      state.search = '';
+      $('menu-search').value = '';
+      $('clear-search').classList.add('hidden');
+      renderMenuList();
+    });
+
+    $('flt-selected').addEventListener('click', () => {
+      state.onlySelected = !state.onlySelected;
+      renderFilterChips();
+      renderMenuList();
+    });
+
+    $('toggle-settings-btn').addEventListener('click', () => {
+      const hidden = $('settings-bar').classList.toggle('hidden');
+      $('toggle-settings-btn').setAttribute('aria-expanded', String(!hidden));
+    });
+
+    function toggleDrawer(open) {
+      $('mobile-drawer').classList.toggle('hidden', !open);
+      $('open-drawer-btn').setAttribute('aria-expanded', String(open));
+      $('app').inert = open;
+      $('mobile-bar').inert = open;
+      document.body.classList.toggle('drawer-open', open);
+      $(open ? 'close-drawer-btn' : 'open-drawer-btn').focus({ preventScroll: true });
+    }
+
+    $('open-drawer-btn').addEventListener('click', () => toggleDrawer(true));
+    $('close-drawer-btn').addEventListener('click', () => toggleDrawer(false));
+    $('mobile-drawer').addEventListener('click', e => {
+      if (e.target === $('mobile-drawer')) toggleDrawer(false);
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !$('mobile-drawer').classList.contains('hidden')) toggleDrawer(false);
+    });
+
+    matchMedia('(min-width: 1024px)').addEventListener('change', e => {
+      if (e.matches && !$('mobile-drawer').classList.contains('hidden')) toggleDrawer(false);
+    });
+
+    $('export-all-json-btn').addEventListener('click', () => {
+      if (!state.savedPlans.length) { showToast(tr("目前沒有已保存的方案可匯出")); return; }
+      const payload = {
+        app: 'LegacyHouseDinnerPlanner',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        plans: state.savedPlans
+      };
+      downloadFile(tr("彤福軒_全部同事方案備份.json"), JSON.stringify(payload, null, 2), 'application/json;charset=utf-8');
+      showToast(tr("已匯出全部 {0} 份方案", state.savedPlans.length));
+    });
+
+    $('import-json-input').addEventListener('change', async e => {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      let imported = 0;
+      for (const file of files) {
+        try {
+          const text = await file.text();
+          const parsed = JSON.parse(text);
+          const list = Array.isArray(parsed.plans) ? parsed.plans : (parsed.quantities ? [parsed] : []);
+          for (const p of list) {
+            const normalized = {
+              id: p.id || uid(),
+              author: p.author || file.name.replace(/\.json$/i, ''),
+              notes: p.notes || '',
+              quantities: p.quantities || {},
+              customPrices: p.customPrices || {},
+              drinks: Array.isArray(p.drinks) ? p.drinks : [],
+              config: p.config || { ...state.config },
+              updatedAt: p.updatedAt || new Date().toISOString()
+            };
+            const existingIdx = state.savedPlans.findIndex(x => x.id === normalized.id);
+            if (existingIdx >= 0) state.savedPlans[existingIdx] = normalized;
+            else state.savedPlans.unshift(normalized);
+            imported++;
+          }
+        } catch {
+          showToast(tr("檔案格式無法解析：{0}", file.name));
+        }
+      }
+      e.target.value = '';
+      if (imported > 0) {
+        persistPlans();
+        renderAll();
+        showToast(tr("成功匯入 {0} 份同事方案！", imported));
+      }
+    });
+
+    $('generate-final-btn').addEventListener('click', generateFinalFromSummary);
+    $('export-summary-csv-btn').addEventListener('click', exportSummaryCSV);
+    $('copy-summary-text-btn').addEventListener('click', () => {
+      const data = computeSummaryData();
+      if (!data.includedPlans.length) { showToast(tr("尚無方案可匯總")); return; }
+      const n = data.includedPlans.length;
+      const lines = [
+        tr("【彤福軒聚餐 · 同事選擇匯總報告】（共 {0} 份方案）", n),
+        '',
+        tr("▌正餐熱門排行："),
+        ...data.mainStats.slice(0, 20).map((s, idx) => tr("{0}. {1} — {2}/{3}票（{4}）", idx + 1, dishName(s.item), s.votes, n, s.voters.join('、'))),
+        '',
+        tr("▌甜品熱門排行（另算）："),
+        ...(data.dessertStats.length ? data.dessertStats.map((s, idx) => tr("{0}. {1} — {2}/{3}票（{4}）", idx + 1, dishName(s.item), s.votes, n, s.voters.join('、'))) : [tr("（無）")]),
+        '',
+        tr("▌口味與忌口備註："),
+        ...(data.notesList.length ? data.notesList.map(x => `• ${x.who}：${x.notes}`) : [tr("（無）")])
+      ];
+      copyText(lines.join('\n'), tr("已複製同事匯總文字報告"));
+    });
+
+    const languageKey = 'legacy_house_language';
+    const staticLabels = [];
+    const labelWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let node = labelWalker.nextNode(); node; node = labelWalker.nextNode()) {
+      if (!node.parentElement.closest('script, [data-lang]') && JAPANESE_UI[node.data.trim()]) {
+        const original = node.data;
+        staticLabels.push(() => { node.data = original.replace(original.trim(), tr(original.trim())); });
+      }
+    }
+    for (const element of document.querySelectorAll('[title], [aria-label], [placeholder]')) {
+      for (const attribute of ['title', 'aria-label', 'placeholder']) {
+        const original = element.getAttribute(attribute);
+        if (original && JAPANESE_UI[original]) {
+          staticLabels.push(() => element.setAttribute(attribute, tr(original)));
+        }
+      }
+    }
+
+    function renderLanguage() {
+      document.documentElement.lang = uiLocale();
+      document.title = tr('彤福軒 · 聚餐選菜與預算助手');
+      for (const updateLabel of staticLabels) updateLabel();
+      document.querySelectorAll('[data-lang]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.lang === state.lang));
+      });
+    }
+
+    const urlLanguage = new URLSearchParams(location.search).get('lang');
+    let storedLanguage;
+    try { storedLanguage = localStorage.getItem(languageKey); } catch {}
+    state.lang = ['zh', 'ja'].includes(urlLanguage) ? urlLanguage : (storedLanguage === 'ja' ? 'ja' : 'zh');
+
+    document.querySelectorAll('[data-lang]').forEach(button => {
+      button.addEventListener('click', () => {
+        state.lang = button.dataset.lang;
+        try { localStorage.setItem(languageKey, state.lang); } catch {}
+        if (new URLSearchParams(location.search).has('lang')) {
+          const url = new URL(location.href);
+          url.searchParams.set('lang', state.lang);
+          try { history.replaceState(null, '', url); } catch {}
+        }
+        renderLanguage();
+        renderAll();
+      });
+    });
+
+    // Init
+    loadStorage();
+    renderLanguage();
+    syncConfigInputs();
+    renderAll();
+  </script>
+</body>
+</html>
