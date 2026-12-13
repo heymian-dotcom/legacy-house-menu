@@ -1,4 +1,4 @@
-Noto Sans CJK subsets
+Noto Sans CJK and Noto Serif CJK subsets
 Copyright 2010-2012, Google Corporation
 Source: https://github.com/notofonts/noto-cjk
 
