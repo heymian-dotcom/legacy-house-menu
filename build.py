@@ -22,9 +22,9 @@ def build(output):
     if output.resolve() == ROOT / "index.html":
         raise ValueError("Choose a different path from the source index.html")
     page = read("index.html")
-    page = re.sub(r'<link rel="stylesheet" href="style.css"\s*/?>',
+    page = re.sub(r'<link rel="stylesheet" href="style\.css(?:\?[^"]*)?"\s*/?>',
                   lambda _: "<style>\n" + read("style.css") + "\n</style>", page)
-    page = re.sub(r'<script src="([^"]+)"></script>',
+    page = re.sub(r'<script src="([^"?]+)(?:\?[^"]*)?"></script>',
                   lambda m: "<script>\n" + read(m.group(1)) + "\n</script>", page)
     page = re.sub(r'(?<![\w/.-])(?:fonts|images)/[\w-]+\.(woff2|webp)', inline_asset, page)
     page = page.replace("</head>", "<!--\n" + read("fonts/OFL.txt") + "\n-->\n</head>")

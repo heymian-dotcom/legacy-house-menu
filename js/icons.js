@@ -1,4 +1,6 @@
 const paths = {
+  expand: 'M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6',
+  shrink: 'M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6',
   left: 'm15 6-6 6 6 6',
   camera: 'M2 7H7L9 4H15L17 7H22V20H2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
   menu: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14 M5 9l3 .2M5 13l3 .2M16 9.2l3-.2M16 13.2l3-.2',

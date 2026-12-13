@@ -52,24 +52,35 @@ assert.equal(computeSummaryData().dessertStats.length, 0);
 state.lang = 'ja';
 assert.ok(app.buildCurrentTextSummary().includes('翡翠日本吉品鮑魚'));
 console.log('Planner checks passed.');
-const { photos, rooms } = runInNewContext(
-  readFileSync(new URL('js/photos.js', import.meta.url), 'utf8') + '\n({photos,rooms})',
+const { photos, rooms, albums, pictures } = runInNewContext(
+  readFileSync(new URL('js/photos.js', import.meta.url), 'utf8') + '\n({photos,rooms,albums,pictures})',
 );
 const ids = new Set(app.MENU_ITEMS.map((i) => i.id));
 for (const id of Object.keys(photos)) assert.ok(ids.has(id), id);
 for (const i of app.MENU_ITEMS.filter((i) => i.cat === '主廚推介')) assert.ok(photos[i.id], i.id);
 assert.deepEqual(Object.keys(rooms).sort(), ['hall', 'private', 'suite']);
-const pictures = [...Object.values(rooms), ...Object.values(photos)];
+const assets = [...Object.values(rooms), ...Object.values(pictures)];
+const used = new Set();
+for (const [id, keys] of Object.entries(albums)) {
+  assert.ok(keys.length > 0);
+  assert.equal(new Set(keys).size, keys.length);
+  for (const key of keys) {
+    assert.ok(pictures[key], id);
+    used.add(key);
+  }
+}
+assert.equal(used.size, Object.keys(pictures).length);
 assert.deepEqual(
   readdirSync(new URL('images/', import.meta.url)).sort(),
-  pictures.map((p) => p.file.slice('images/'.length)).sort(),
+  assets.map((p) => p.file.slice('images/'.length)).sort(),
 );
-for (const p of pictures) {
+for (const p of assets) {
   assert.equal(new URL(p.source).protocol, 'https:');
   assert.ok(p.credit.trim() && p.evidence.trim(), p.file);
+  if (p.note) assert.ok(p.ja, p.file);
   const bytes = readFileSync(new URL(p.file, import.meta.url));
   assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
 }
 console.log(
-  `Checked ${Object.keys(photos).length} dishes with photos and ${Object.keys(rooms).length} room photos.`,
+  `Checked ${Object.keys(photos).length} selections with ${Object.keys(pictures).length} unique dish photos and ${Object.keys(rooms).length} room photos.`,
 );

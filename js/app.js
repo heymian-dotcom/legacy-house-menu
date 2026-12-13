@@ -8,16 +8,6 @@ const emptyDraft = () => ({
   customPrices: {},
   drinks: [],
 });
-// A self-contained download embeds the photos in this script. Keep large
-// data URLs out of the HTML that is rebuilt for every search keystroke.
-for (const photo of [...Object.values(rooms), ...Object.values(photos)]) {
-  const prefix = 'data:image/webp;base64,';
-  if (!photo.file.startsWith(prefix) || !URL.createObjectURL) continue;
-  const binary = atob(photo.file.slice(prefix.length));
-  const bytes = new Uint8Array(binary.length);
-  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-  photo.file = URL.createObjectURL(new Blob([bytes], { type: 'image/webp' }));
-}
 let slide = 0,
   withPhoto = false;
 function showRoom(n) {
@@ -35,69 +25,9 @@ function showRoom(n) {
     `<span aria-live="polite">${slide + 1} / ${gallery.length}</span>` +
     iconButton('next', L('下一張', '次へ'), 'right');
 }
-function credit(photo) {
-  return `<a class="credit" href="${esc(photo.source)}" target="_blank" rel="noopener noreferrer">${esc(photo.credit)} ↗</a>`;
-}
-function photoNote(id) {
-  const notes = {
-    m05: L('右邊六件為魚子醬金磚豆腐。', '右側の6個がキャビア添えの豆腐です。'),
-    m09: L('店員正在打開富貴雞的外層。', '富貴鶏の包みを開いているところです。'),
-    m10: L('相中為前菜拼盤，百香果在前方。', '前菜の盛り合わせの手前がパッションフルーツです。'),
-    m15: L('試味餐單前菜拼盤，右邊為五香燻鯧魚。', 'コースの前菜三種。右がマナガツオです。'),
-    m16: L('右邊為涼拌鮑魚。', '右側がアワビの冷菜です。'),
-    m17: L('右邊為釀蝦膠羊肚菌，左邊為牛肉粒。', '右がアミガサタケのエビすり身詰め、左が牛肉です。'),
-    m21: L(
-      '燒腩仔在拼盤後方，前排是叉燒和乳豬。',
-      '奥が豚バラ肉のロースト、手前がチャーシューと仔豚です。',
-    ),
-    m25: L(
-      '這是燒味拼盤上的乳豬特寫，份量與單點有別。',
-      '盛り合わせの仔豚のアップです。単品の分量とは異なります。',
-    ),
-    m62: L('取自李志偉師傅分享的製作影片。', '李志偉シェフの調理動画からの一場面です。'),
-    d11: L('右邊為陳皮紅豆沙。', '右側が陳皮入りのお汁粉です。'),
-    m24: L('相中拼盤選配叉燒及乳豬。', '写真はチャーシューと仔豚の盛り合わせです。'),
-    d09: L('左邊為楊枝甘露。', '左側が楊枝甘露です。'),
-  };
-  if (['m22', 'm23'].includes(id))
-    return L(
-      '原帖未註明燒鵝份量，請按餐牌選擇例或半隻。',
-      '写真は分量の記載がありません。注文時はサイズをご確認ください。',
-    );
-  const gallery = ['m07', 'm16', 'm30'].includes(id)
-    ? L(
-        '按同組相簿的餐單、相片次序及畫面配對，未能讀取單張圖說。',
-        '同じアルバムの献立と写真の順序・内容を照合しました。個別の説明文は未確認です。',
-      )
-    : '';
-  const thumbnail = photos[id].thumbnail
-    ? L('此為 Yahoo 圖片索引所收錄的原帖縮圖。', 'Yahoo 画像検索に収録された元投稿のサムネイルです。')
-    : '';
-  return [notes[id], gallery, thumbnail].filter(Boolean).join(' ');
-}
-function evidence(photo) {
-  const direct =
-    photo.original?.startsWith('https://') && !photo.thumbnail
-      ? credit({ source: photo.original, credit: L('查看原圖', '元画像を見る') })
-      : '';
-  return `<details class="evidence">
-    <summary>${L('相片配對資料', '写真と料理の照合情報')}</summary>
-    <small>${esc(photo.evidence)}</small>${direct}
-  </details>`;
-}
-function sources() {
-  const dishes = MENU_ITEMS.filter((i) => photos[i.id]);
-  openDialog(
-    L('相片來源', '写真の出典'),
-    `
-  <p>${L('餐廳實景來自香港瑰麗酒店。菜相來自酒店官網、主廚或食客公開分享，份量及擺盤或有不同。按菜相可查看配對資料，未能核對的菜式只列文字。', '店内写真はホテル公式サイトより。料理は公式サイト・公開投稿で確認したものです。盛り付けや分量は時期により異なります。')}</p>
-  ${credit(rooms.hall)}
-  <p>${L('附來源的菜式', '写真あり')} · ${dishes.length} / ${MENU_ITEMS.length}</p>
-  <div class="source-list">${dishes.map((i) => row(dishName(i), credit(photos[i.id]))).join('')}</div>`,
-  );
-}
 const compact = matchMedia('(max-width: 940px)');
 const dialog = $('modal');
+allowSwipe(dialog);
 const basket = $('basket');
 let listMode = false,
   threshold = 2,
@@ -214,8 +144,8 @@ function dishCard(item, photo) {
   return `<article data-dish="${id}" class="dish ${qty ? 'chosen' : ''} ${photo ? 'photo' : ''}">
     ${
       photo
-        ? `<button data-act="detail" data-key="${id}" class="picture" aria-label="${esc(name)} · ${L('實拍及來源', '写真・出典')}">
-      <img loading="lazy" src="${photos[id].file}" alt="">${timed ? `<span>${icon('time', 14)}${note}</span>` : ''}</button>`
+        ? `<button data-act="detail" data-key="${id}" class="picture" aria-label="${esc(name)} · ${L('實拍及來源', '写真・出典')} · ${photos[id].length}">
+      <img loading="lazy" src="${photos[id][0].file}" alt="">${photos[id].length > 1 ? `<span class="photo-count">${icon('camera', 14)}${photos[id].length}</span>` : ''}${timed ? `<span>${icon('time', 14)}${note}</span>` : ''}</button>`
         : ''
     }
     <div class="dish-content">
@@ -562,12 +492,7 @@ function dishDetails(item) {
   openDialog(
     dishName(item),
     `
-    ${
-      photos[id]
-        ? `<img class="hero-dish" src="${photos[id].file}" alt="${esc(dishName(item))}"><small class="byline">${L('相片來源', '写真の出典')} · ${credit(photos[id])}</small><small>${photoNote(id)}</small>
-       ${evidence(photos[id])}`
-        : ''
-    }
+    ${albumMarkup(item)}
     ${dishOriginalHTML(item)}
     <p>${[tr(item.cat), price === null ? tr('時價') : fmt(price), dishUnit(item), dishNote(item)].filter(Boolean).join(' · ')}</p>
     ${dishExplanation(item) ? `<p>${dishExplanation(item)}</p>` : ''}
@@ -788,6 +713,10 @@ const actions = {
     listMode = true;
     renderMenu();
   },
+  'next-photo': () => changePhoto(1),
+  'previous-photo': () => changePhoto(-1),
+  'pick-photo': (key) => changePhoto(0, Number(key)),
+  enlarge: (_, btn) => enlargePhoto(btn),
   detail: (key) => dishDetails(MENU_MAP[key]),
   step: (key, btn) => step(key, +btn.dataset.step),
   remove: (key) => {
